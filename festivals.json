@@ -4,9 +4,9 @@
     "regionScope": "nationwide",
     "sourceName": "관광공사·지자체·문화포털",
     "sourceHomepage": "https://korean.visitkorea.or.kr/kfes/list/wntyFstvlList.do",
-    "lastCheckedAt": "2026-11-27T21:08:49.458Z",
-    "windowStart": "2026-11-28",
-    "windowEnd": "2027-01-12",
+    "lastCheckedAt": "2026-11-28T21:12:58.451Z",
+    "windowStart": "2026-11-29",
+    "windowEnd": "2027-01-13",
     "originLabel": "서울시청 기준"
   },
   "festivals": [
@@ -39,7 +39,7 @@
       "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=393",
       "sourceName": "서울시 펀서울",
       "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=393",
-      "lastCheckedAt": "2026-11-27T21:08:49.458Z",
+      "lastCheckedAt": "2026-11-28T21:12:58.451Z",
       "sourceUpdatedAt": null,
       "evidenceUrls": [
         "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=393"
@@ -49,7 +49,7 @@
       "visitFacts": [
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=393",
-          "checkedAt": "2026-11-27",
+          "checkedAt": "2026-11-28",
           "validThrough": "2026-11-30",
           "eventStartDate": "2026-08-29",
           "eventEndDate": "2026-11-30",
@@ -90,7 +90,7 @@
       "officialUrl": "https://ulsansnow.com/",
       "sourceName": "대한민국 구석구석 축제",
       "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=351cd2d7-3873-428b-a508-df9bce612bfc",
-      "lastCheckedAt": "2026-11-27T21:08:49.458Z",
+      "lastCheckedAt": "2026-11-28T21:12:58.451Z",
       "sourceUpdatedAt": "2026-11-20",
       "evidenceUrls": [
         "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=351cd2d7-3873-428b-a508-df9bce612bfc",
@@ -132,7 +132,7 @@
       "officialUrl": "https://www.haeundae.go.kr/tour/index.do?menuCd=DOM_000000309006000000",
       "sourceName": "대한민국 구석구석 축제",
       "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=b3b7a23c-c7f6-45db-930a-b139e4d8cd9f",
-      "lastCheckedAt": "2026-11-27T21:08:49.458Z",
+      "lastCheckedAt": "2026-11-28T21:12:58.451Z",
       "sourceUpdatedAt": "2026-11-13",
       "evidenceUrls": [
         "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=b3b7a23c-c7f6-45db-930a-b139e4d8cd9f",
@@ -172,7 +172,7 @@
       "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=383",
       "sourceName": "서울시 펀서울",
       "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=383",
-      "lastCheckedAt": "2026-11-27T21:08:49.458Z",
+      "lastCheckedAt": "2026-11-28T21:12:58.451Z",
       "sourceUpdatedAt": null,
       "evidenceUrls": [
         "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=383"
@@ -182,7 +182,7 @@
       "visitFacts": [
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=383",
-          "checkedAt": "2026-11-27",
+          "checkedAt": "2026-11-28",
           "validThrough": "2026-11-29",
           "eventStartDate": "2026-09-18",
           "eventEndDate": "2026-11-29",
@@ -191,7 +191,7 @@
         },
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=383",
-          "checkedAt": "2026-11-27",
+          "checkedAt": "2026-11-28",
           "validThrough": "2026-11-29",
           "eventStartDate": "2026-09-18",
           "eventEndDate": "2026-11-29",
@@ -202,61 +202,128 @@
       "featured": false
     },
     {
-      "id": "funseoul-923",
-      "title": "2026 동작사육신 충효예술한마당",
-      "area": "서울특별시 동작구",
+      "id": "513a8a6a-bb81-4f07-ac87-b58b40d14db9",
+      "title": "정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제",
+      "area": "강원특별자치도 강릉시",
       "location": {
-        "latitude": 37.51416049195878,
-        "longitude": 126.94855147030952
+        "latitude": 37.80522394561775,
+        "longitude": 128.90674574912785
       },
-      "distanceKm": 6,
-      "dateLabel": "10.3–11.28",
-      "startDate": "2026-10-03",
-      "endDate": "2026-11-28",
+      "distanceKm": 172,
+      "dateLabel": "12.31–1.1",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-01",
       "price": "무료",
       "priceDetail": "무료",
       "themes": [
+        "family",
+        "night",
+        "nature",
         "culture"
       ],
-      "fit": "문화 산책·주말 나들이",
-      "summary": "지역 축제 · 세부 프로그램과 참여 조건은 공식 안내에서 확인해 주세요.",
-      "program": "지역 축제 · 세부 프로그램과 참여 조건은 공식 안내에서 확인해 주세요.",
-      "visitTip": "날씨나 현장 상황에 따라 일정이 바뀔 수 있어 출발 전 공식 공지를 확인해 주세요.",
-      "venue": "사육신 역사관 및 야외마당 갤러리",
+      "fit": "아이와 함께·가족 나들이",
+      "summary": "2027년 정미년, 강릉의 겨울 바다가 화려하고 특별한 축제의 무대로 변신한다. 주문진·경포·정동진에서 펼쳐지는 해맞이 행사는 신나는 공연부터 화려한 불꽃놀이, 새해 소원을 담는 체험까지 즐길 거리가 많이 준비되어있다. 올해 새롭게 선보이는 메인 이벤트 ‘주문진 도깨비 불꽃 축제’는 칠흑 같은 밤바다에 드론과 조명으로 신비로운 도깨비불이 나타나고, 자정 카운트다운이 끝나면 주문진도깨비 방파제에서 약 20분간 대형 불꽃이 밤하늘을 수놓는 이벤트이다. 경포해변에서는 귀여운 양을 테마로 한 조명 포토존과 소원나무가 기다리고, 정동진에서는 모래시계 회전식과 함께 낭만적인 새해맞이가 펼쳐진다.",
+      "program": "1. 메인프로그램 - 특설무대 공연 및 모래시계회전식(정동진) 2. 부대프로그램 - 양의 해 테마 체험 프로그램, 소원쓰기 3. 주요 이벤트 - 주문진 도깨비 불꽃 축제(주문진 도깨비 방파제) [주차 안내] 1. 주문진 : 주문진항관광지공영주차장(주문진읍 신리제방2길 40) 2. 경포 : 경포공영주차장(경포로475번길 5), 경포호수광장주차장(강문동 263) 3. 정동진 : 정동초등학교 운동장(강동면 헌화로 1055, 31일 18시 이후 이용 가능 임시주차장)",
+      "visitTip": "야간 운영 시간과 마지막 입장 시간을 공식 공지에서 확인해 주세요.",
+      "venue": "강원특별자치도 강릉시 경포로 515 (안현동) 주문진 도깨비 방파제, 경포해변, 정동진 모래시계공원",
       "hours": "운영 시간은 공식 공지 확인",
-      "accent": "#B2763D",
-      "tint": "#F8EFE4",
-      "emoji": "🎭",
-      "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=923",
-      "sourceName": "서울시 펀서울",
-      "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=923",
-      "lastCheckedAt": "2026-11-27T21:08:49.458Z",
-      "sourceUpdatedAt": null,
+      "accent": "#6C63FF",
+      "tint": "#EEEAFE",
+      "emoji": "🎪",
+      "officialUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=513a8a6a-bb81-4f07-ac87-b58b40d14db9",
+      "sourceName": "대한민국 구석구석 축제",
+      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=513a8a6a-bb81-4f07-ac87-b58b40d14db9",
+      "lastCheckedAt": "2026-11-28T21:12:58.451Z",
+      "sourceUpdatedAt": "2026-11-25",
       "evidenceUrls": [
-        "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=923"
+        "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=513a8a6a-bb81-4f07-ac87-b58b40d14db9",
+        "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/513a8a6a-bb81-4f07-ac87-b58b40d14db9_9.jpg"
       ],
-      "officialImageUrl": null,
+      "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/513a8a6a-bb81-4f07-ac87-b58b40d14db9_9.jpg",
       "editorialVerifiedAt": null,
-      "visitFacts": [
-        {
-          "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=923",
-          "checkedAt": "2026-11-27",
-          "validThrough": "2026-11-28",
-          "eventStartDate": "2026-10-03",
-          "eventEndDate": "2026-11-28",
-          "kind": "hours",
-          "text": "9:00~18:00 / 일, 월 및 한글날 휴무"
-        },
-        {
-          "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=923",
-          "checkedAt": "2026-11-27",
-          "validThrough": "2026-11-28",
-          "eventStartDate": "2026-10-03",
-          "eventEndDate": "2026-11-28",
-          "kind": "audience",
-          "text": "누구나"
-        }
+      "featured": false
+    },
+    {
+      "id": "e79ad504-4e44-46d4-950c-cff9292665c1",
+      "title": "평창송어축제",
+      "area": "강원특별자치도 평창군",
+      "location": {
+        "latitude": 37.6331795130163,
+        "longitude": 128.556991232543
+      },
+      "distanceKm": 139,
+      "dateLabel": "1.1–1.31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-31",
+      "price": "유료",
+      "priceDetail": "유료",
+      "themes": [
+        "family",
+        "culture"
       ],
+      "fit": "아이와 함께·가족 나들이",
+      "summary": "*하기 축제 내용은 2026년 축제 내용으로, 2027년도 축제 내용은 업데이트 중에 있습니다* 우리 조상들은 매년 겨울이 되면 눈이 많이 내려 옆집까지 서로 줄을 메어놓고, 그 줄을 따라 눈 터널을 만들어 왕래를 하였고, 차가운 강바람에 개여울이 일찍 합강(合江)되면 강속의 큰 바위를 망치로 두드려 겨울 물고기를 사냥해서 한끼니를 때우던 그 어렵던 시절이 있었다. 바로 이곳에 우리 선조들의 삶의 핍박을 축제로 승화시켜 눈과, 얼음, 송어가 함께하는 겨울이야기 라는 주제로 매년 12월말부터 1월말까지 평창송어축제가 한마당 펼쳐진다. 얼음 위에서 보면 오대천에서 노니는 어류가 투명하게 보이는 가운데 송어낚시의 짜릿한 손맛을 느끼며 다양한 겨울체험 행사와 함께 진정한 겨울축제의 즐거움을 함께 느낄 수 있다.",
+      "program": "얼음낚시, 텐트낚시, 어린이낚시터, 황금송어맨손잡기, 얼음광장체험놀이(눈썰매, 스노우래프팅, 얼음자전거, 아르고탑승체험, 스케이트등) * 이용요금 텐트낚시(종합권) 49,000원 / 텐트낚시 초등학생(종합권) 43,000원 텐트낚시 39,000원 / 텐트낚시 초등학생 30,000원 얼음낚시(종합권) 43,000원 / 얼음낚시 초등학생(종합권) 35,000원 얼음낚시 25,000원 / 얼음낚시 초등학생 20,000원 실내낚시 20,000원 / 맨손잡기 20,000원 놀이시설(종합권) 30,000원 / 산송어 20,000원",
+      "visitTip": "날씨나 현장 상황에 따라 일정이 바뀔 수 있어 출발 전 공식 공지를 확인해 주세요.",
+      "venue": "강원특별자치도 평창군 진부면 경강로 3562",
+      "hours": "운영 시간은 공식 공지 확인",
+      "accent": "#6C63FF",
+      "tint": "#EEEAFE",
+      "emoji": "🎪",
+      "officialUrl": "https://www.festival700.or.kr/",
+      "sourceName": "대한민국 구석구석 축제",
+      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=e79ad504-4e44-46d4-950c-cff9292665c1",
+      "lastCheckedAt": "2026-11-28T21:12:58.451Z",
+      "sourceUpdatedAt": "2026-11-03",
+      "evidenceUrls": [
+        "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=e79ad504-4e44-46d4-950c-cff9292665c1",
+        "https://www.festival700.or.kr/",
+        "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/e79ad504-4e44-46d4-950c-cff9292665c1_111.jpg"
+      ],
+      "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/e79ad504-4e44-46d4-950c-cff9292665c1_111.jpg",
+      "editorialVerifiedAt": null,
+      "featured": false
+    },
+    {
+      "id": "02a1c2ab-bce7-404a-9c8f-4eb4ac69acb3",
+      "title": "얼음나라화천 산천어축제",
+      "area": "강원특별자치도 화천군",
+      "location": {
+        "latitude": 38.1126243028008,
+        "longitude": 127.709881168906
+      },
+      "distanceKm": 88,
+      "dateLabel": "1.9–1.31",
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-31",
+      "price": "유료",
+      "priceDetail": "유료 (자세한 사항은 홈페이지 참조.)",
+      "themes": [
+        "family",
+        "food",
+        "culture"
+      ],
+      "fit": "아이와 함께·가족 나들이",
+      "summary": "*하기 축제 내용은 2026년 축제 내용으로, 2027년도 축제 내용은 업데이트 중에 있습니다* 강원특별자치도 화천에서 열리는 얼음나라화천 산천어축제는 2011년 미국 CNN이 선정한 '겨울의 7대 불가사의' 중 하나로 꼽힌 이색 겨울축제다. 물 맑기로 유명한 화천천이 꽁꽁 얼어붙는 매년 1월에 축제가 열리며 얼음낚시, 맨손잡기 등으로 계곡의 여왕이라고 불리는 산천어를 잡는 체험을 할 수 있다. 산천어 얼음낚시의 손맛은 물론 바로 회나 구이로 맛있게 먹을 수 있고 낚시 외에도 얼음썰매, 눈썰매, 봅슬레이 등의 다양한 겨울놀이가 펼쳐져 매년 100만명 이상이 방문하고 있다.",
+      "program": "산천어 체험 : 얼음낚시(현장/예약), 맨손잡기, 루어낚시 눈/얼음 체험 : 눈썰매, 얼음썰매, 하늘가르기, 얼곰이성 미끄럼틀, 얼음축구, 컬링, 피겨 스케이트, 빙판 버블슈트 문화/이벤트 : 축제 여는 마당, 화천 복불복 이벤트, 얼음나라 방송국, 호국이 체험존, 화천 관광 홍보관 등 편의/안전 : 종합안내센터, 낚시 가이드, 몸녹임/유아쉼터, 이동 도우미, 의료 센터, 재난구조대, 화천소방서 등 먹거리/살거리 : 산천어식당, 산천어 회센터/구이터, 향토주전부리장, 농특산물 판매점, 기념품 판매점 등 연계 행사 및 관광지 : 선등거리 페스티벌, 세계 최대 실내 얼음조각광장, 화천 산천어 파크골프장, 산타우체국 한국 본점, 백암산 케이블카 등",
+      "visitTip": "예약이 필요한 프로그램이 있을 수 있어 공식 공지를 먼저 확인해 주세요.",
+      "venue": "강원특별자치도 화천군 화천읍 산천어길 137",
+      "hours": "운영 시간은 공식 공지 확인",
+      "accent": "#6C63FF",
+      "tint": "#EEEAFE",
+      "emoji": "🎪",
+      "officialUrl": "https://www.narafestival.com/01_icenara/",
+      "sourceName": "대한민국 구석구석 축제",
+      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=02a1c2ab-bce7-404a-9c8f-4eb4ac69acb3",
+      "lastCheckedAt": "2026-11-28T21:12:58.451Z",
+      "sourceUpdatedAt": "2026-06-18",
+      "evidenceUrls": [
+        "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=02a1c2ab-bce7-404a-9c8f-4eb4ac69acb3",
+        "https://www.narafestival.com/01_icenara/",
+        "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/02a1c2ab-bce7-404a-9c8f-4eb4ac69acb3_314.jpg"
+      ],
+      "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/02a1c2ab-bce7-404a-9c8f-4eb4ac69acb3_314.jpg",
+      "editorialVerifiedAt": null,
       "featured": false
     },
     {
@@ -290,7 +357,7 @@
       "officialUrl": "https://www.pajucf.or.kr/business/02_4.php",
       "sourceName": "대한민국 구석구석 축제",
       "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=5731ca2a-5bab-4148-94d2-556f59dd0a69",
-      "lastCheckedAt": "2026-11-27T21:08:49.458Z",
+      "lastCheckedAt": "2026-11-28T21:12:58.451Z",
       "sourceUpdatedAt": "2026-10-20",
       "evidenceUrls": [
         "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=5731ca2a-5bab-4148-94d2-556f59dd0a69",
@@ -334,7 +401,7 @@
       "officialUrl": "https://www.hpftf.or.kr/contentsView.do?pageId=www257",
       "sourceName": "대한민국 구석구석 축제",
       "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=3afbe8aa-05a3-4cdc-aa7a-81ae0bb36cfd",
-      "lastCheckedAt": "2026-11-27T21:08:49.458Z",
+      "lastCheckedAt": "2026-11-28T21:12:58.451Z",
       "sourceUpdatedAt": "2026-11-16",
       "evidenceUrls": [
         "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=3afbe8aa-05a3-4cdc-aa7a-81ae0bb36cfd",
@@ -342,131 +409,6 @@
         "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/3afbe8aa-05a3-4cdc-aa7a-81ae0bb36cfd_95.jpg"
       ],
       "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/3afbe8aa-05a3-4cdc-aa7a-81ae0bb36cfd_95.jpg",
-      "editorialVerifiedAt": null,
-      "featured": false
-    },
-    {
-      "id": "513a8a6a-bb81-4f07-ac87-b58b40d14db9",
-      "title": "정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제",
-      "area": "강원특별자치도 강릉시",
-      "location": {
-        "latitude": 37.80522394561775,
-        "longitude": 128.90674574912785
-      },
-      "distanceKm": 172,
-      "dateLabel": "12.31–1.1",
-      "startDate": "2026-12-31",
-      "endDate": "2027-01-01",
-      "price": "무료",
-      "priceDetail": "무료",
-      "themes": [
-        "family",
-        "night",
-        "nature",
-        "culture"
-      ],
-      "fit": "아이와 함께·가족 나들이",
-      "summary": "2027년 정미년, 강릉의 겨울 바다가 화려하고 특별한 축제의 무대로 변신한다. 주문진·경포·정동진에서 펼쳐지는 해맞이 행사는 신나는 공연부터 화려한 불꽃놀이, 새해 소원을 담는 체험까지 즐길 거리가 많이 준비되어있다. 올해 새롭게 선보이는 메인 이벤트 ‘주문진 도깨비 불꽃 축제’는 칠흑 같은 밤바다에 드론과 조명으로 신비로운 도깨비불이 나타나고, 자정 카운트다운이 끝나면 주문진도깨비 방파제에서 약 20분간 대형 불꽃이 밤하늘을 수놓는 이벤트이다. 경포해변에서는 귀여운 양을 테마로 한 조명 포토존과 소원나무가 기다리고, 정동진에서는 모래시계 회전식과 함께 낭만적인 새해맞이가 펼쳐진다.",
-      "program": "1. 메인프로그램 - 특설무대 공연 및 모래시계회전식(정동진) 2. 부대프로그램 - 양의 해 테마 체험 프로그램, 소원쓰기 3. 주요 이벤트 - 주문진 도깨비 불꽃 축제(주문진 도깨비 방파제) [주차 안내] 1. 주문진 : 주문진항관광지공영주차장(주문진읍 신리제방2길 40) 2. 경포 : 경포공영주차장(경포로475번길 5), 경포호수광장주차장(강문동 263) 3. 정동진 : 정동초등학교 운동장(강동면 헌화로 1055, 31일 18시 이후 이용 가능 임시주차장)",
-      "visitTip": "야간 운영 시간과 마지막 입장 시간을 공식 공지에서 확인해 주세요.",
-      "venue": "강원특별자치도 강릉시 경포로 515 (안현동) 주문진 도깨비 방파제, 경포해변, 정동진 모래시계공원",
-      "hours": "운영 시간은 공식 공지 확인",
-      "accent": "#6C63FF",
-      "tint": "#EEEAFE",
-      "emoji": "🎪",
-      "officialUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=513a8a6a-bb81-4f07-ac87-b58b40d14db9",
-      "sourceName": "대한민국 구석구석 축제",
-      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=513a8a6a-bb81-4f07-ac87-b58b40d14db9",
-      "lastCheckedAt": "2026-11-27T21:08:49.458Z",
-      "sourceUpdatedAt": "2026-11-25",
-      "evidenceUrls": [
-        "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=513a8a6a-bb81-4f07-ac87-b58b40d14db9",
-        "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/513a8a6a-bb81-4f07-ac87-b58b40d14db9_9.jpg"
-      ],
-      "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/513a8a6a-bb81-4f07-ac87-b58b40d14db9_9.jpg",
-      "editorialVerifiedAt": null,
-      "featured": false
-    },
-    {
-      "id": "e79ad504-4e44-46d4-950c-cff9292665c1",
-      "title": "평창송어축제",
-      "area": "강원특별자치도 평창군",
-      "location": {
-        "latitude": 37.6331795130163,
-        "longitude": 128.556991232543
-      },
-      "distanceKm": 139,
-      "dateLabel": "1.1–1.31",
-      "startDate": "2027-01-01",
-      "endDate": "2027-01-31",
-      "price": "유료",
-      "priceDetail": "유료",
-      "themes": [
-        "family",
-        "culture"
-      ],
-      "fit": "아이와 함께·가족 나들이",
-      "summary": "*하기 축제 내용은 2026년 축제 내용으로, 2027년도 축제 내용은 업데이트 중에 있습니다* 우리 조상들은 매년 겨울이 되면 눈이 많이 내려 옆집까지 서로 줄을 메어놓고, 그 줄을 따라 눈 터널을 만들어 왕래를 하였고, 차가운 강바람에 개여울이 일찍 합강(合江)되면 강속의 큰 바위를 망치로 두드려 겨울 물고기를 사냥해서 한끼니를 때우던 그 어렵던 시절이 있었다. 바로 이곳에 우리 선조들의 삶의 핍박을 축제로 승화시켜 눈과, 얼음, 송어가 함께하는 겨울이야기 라는 주제로 매년 12월말부터 1월말까지 평창송어축제가 한마당 펼쳐진다. 얼음 위에서 보면 오대천에서 노니는 어류가 투명하게 보이는 가운데 송어낚시의 짜릿한 손맛을 느끼며 다양한 겨울체험 행사와 함께 진정한 겨울축제의 즐거움을 함께 느낄 수 있다.",
-      "program": "얼음낚시, 텐트낚시, 어린이낚시터, 황금송어맨손잡기, 얼음광장체험놀이(눈썰매, 스노우래프팅, 얼음자전거, 아르고탑승체험, 스케이트등) * 이용요금 텐트낚시(종합권) 49,000원 / 텐트낚시 초등학생(종합권) 43,000원 텐트낚시 39,000원 / 텐트낚시 초등학생 30,000원 얼음낚시(종합권) 43,000원 / 얼음낚시 초등학생(종합권) 35,000원 얼음낚시 25,000원 / 얼음낚시 초등학생 20,000원 실내낚시 20,000원 / 맨손잡기 20,000원 놀이시설(종합권) 30,000원 / 산송어 20,000원",
-      "visitTip": "날씨나 현장 상황에 따라 일정이 바뀔 수 있어 출발 전 공식 공지를 확인해 주세요.",
-      "venue": "강원특별자치도 평창군 진부면 경강로 3562",
-      "hours": "운영 시간은 공식 공지 확인",
-      "accent": "#6C63FF",
-      "tint": "#EEEAFE",
-      "emoji": "🎪",
-      "officialUrl": "https://www.festival700.or.kr/",
-      "sourceName": "대한민국 구석구석 축제",
-      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=e79ad504-4e44-46d4-950c-cff9292665c1",
-      "lastCheckedAt": "2026-11-27T21:08:49.458Z",
-      "sourceUpdatedAt": "2026-11-03",
-      "evidenceUrls": [
-        "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=e79ad504-4e44-46d4-950c-cff9292665c1",
-        "https://www.festival700.or.kr/",
-        "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/e79ad504-4e44-46d4-950c-cff9292665c1_111.jpg"
-      ],
-      "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/e79ad504-4e44-46d4-950c-cff9292665c1_111.jpg",
-      "editorialVerifiedAt": null,
-      "featured": false
-    },
-    {
-      "id": "02a1c2ab-bce7-404a-9c8f-4eb4ac69acb3",
-      "title": "얼음나라화천 산천어축제",
-      "area": "강원특별자치도 화천군",
-      "location": {
-        "latitude": 38.1126243028008,
-        "longitude": 127.709881168906
-      },
-      "distanceKm": 88,
-      "dateLabel": "1.9–1.31",
-      "startDate": "2027-01-09",
-      "endDate": "2027-01-31",
-      "price": "유료",
-      "priceDetail": "유료 (자세한 사항은 홈페이지 참조.)",
-      "themes": [
-        "family",
-        "food",
-        "culture"
-      ],
-      "fit": "아이와 함께·가족 나들이",
-      "summary": "*하기 축제 내용은 2026년 축제 내용으로, 2027년도 축제 내용은 업데이트 중에 있습니다* 강원특별자치도 화천에서 열리는 얼음나라화천 산천어축제는 2011년 미국 CNN이 선정한 '겨울의 7대 불가사의' 중 하나로 꼽힌 이색 겨울축제다. 물 맑기로 유명한 화천천이 꽁꽁 얼어붙는 매년 1월에 축제가 열리며 얼음낚시, 맨손잡기 등으로 계곡의 여왕이라고 불리는 산천어를 잡는 체험을 할 수 있다. 산천어 얼음낚시의 손맛은 물론 바로 회나 구이로 맛있게 먹을 수 있고 낚시 외에도 얼음썰매, 눈썰매, 봅슬레이 등의 다양한 겨울놀이가 펼쳐져 매년 100만명 이상이 방문하고 있다.",
-      "program": "산천어 체험 : 얼음낚시(현장/예약), 맨손잡기, 루어낚시 눈/얼음 체험 : 눈썰매, 얼음썰매, 하늘가르기, 얼곰이성 미끄럼틀, 얼음축구, 컬링, 피겨 스케이트, 빙판 버블슈트 문화/이벤트 : 축제 여는 마당, 화천 복불복 이벤트, 얼음나라 방송국, 호국이 체험존, 화천 관광 홍보관 등 편의/안전 : 종합안내센터, 낚시 가이드, 몸녹임/유아쉼터, 이동 도우미, 의료 센터, 재난구조대, 화천소방서 등 먹거리/살거리 : 산천어식당, 산천어 회센터/구이터, 향토주전부리장, 농특산물 판매점, 기념품 판매점 등 연계 행사 및 관광지 : 선등거리 페스티벌, 세계 최대 실내 얼음조각광장, 화천 산천어 파크골프장, 산타우체국 한국 본점, 백암산 케이블카 등",
-      "visitTip": "예약이 필요한 프로그램이 있을 수 있어 공식 공지를 먼저 확인해 주세요.",
-      "venue": "강원특별자치도 화천군 화천읍 산천어길 137",
-      "hours": "운영 시간은 공식 공지 확인",
-      "accent": "#6C63FF",
-      "tint": "#EEEAFE",
-      "emoji": "🎪",
-      "officialUrl": "https://www.narafestival.com/01_icenara/",
-      "sourceName": "대한민국 구석구석 축제",
-      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=02a1c2ab-bce7-404a-9c8f-4eb4ac69acb3",
-      "lastCheckedAt": "2026-11-27T21:08:49.458Z",
-      "sourceUpdatedAt": "2026-06-18",
-      "evidenceUrls": [
-        "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=02a1c2ab-bce7-404a-9c8f-4eb4ac69acb3",
-        "https://www.narafestival.com/01_icenara/",
-        "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/02a1c2ab-bce7-404a-9c8f-4eb4ac69acb3_314.jpg"
-      ],
-      "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/02a1c2ab-bce7-404a-9c8f-4eb4ac69acb3_314.jpg",
       "editorialVerifiedAt": null,
       "featured": false
     },
@@ -501,7 +443,7 @@
       "officialUrl": "https://www.visitbusan.net/v/7xYD",
       "sourceName": "대한민국 구석구석 축제",
       "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=e3602c24-c587-49b6-b966-87e0d55d7f80",
-      "lastCheckedAt": "2026-11-27T21:08:49.458Z",
+      "lastCheckedAt": "2026-11-28T21:12:58.451Z",
       "sourceUpdatedAt": "2026-11-19",
       "evidenceUrls": [
         "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=e3602c24-c587-49b6-b966-87e0d55d7f80",
@@ -541,7 +483,7 @@
       "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=855",
       "sourceName": "서울시 펀서울",
       "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=855",
-      "lastCheckedAt": "2026-11-27T21:08:49.458Z",
+      "lastCheckedAt": "2026-11-28T21:12:58.451Z",
       "sourceUpdatedAt": null,
       "evidenceUrls": [
         "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=855"
@@ -551,7 +493,7 @@
       "visitFacts": [
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=855",
-          "checkedAt": "2026-11-27",
+          "checkedAt": "2026-11-28",
           "validThrough": "2026-11-29",
           "eventStartDate": "2026-11-04",
           "eventEndDate": "2026-11-29",
@@ -560,7 +502,7 @@
         },
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=855",
-          "checkedAt": "2026-11-27",
+          "checkedAt": "2026-11-28",
           "validThrough": "2026-11-29",
           "eventStartDate": "2026-11-04",
           "eventEndDate": "2026-11-29",
@@ -601,7 +543,7 @@
       "officialUrl": "https://p-petstar.imweb.me/",
       "sourceName": "대한민국 구석구석 축제",
       "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=06c85b3f-b302-4025-9cc5-27ec77b3a5ff",
-      "lastCheckedAt": "2026-11-27T21:08:49.458Z",
+      "lastCheckedAt": "2026-11-28T21:12:58.451Z",
       "sourceUpdatedAt": "2026-11-27",
       "evidenceUrls": [
         "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=06c85b3f-b302-4025-9cc5-27ec77b3a5ff",
@@ -610,64 +552,6 @@
       ],
       "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/06c85b3f-b302-4025-9cc5-27ec77b3a5ff_153.jpg",
       "editorialVerifiedAt": null,
-      "featured": false
-    },
-    {
-      "id": "funseoul-970",
-      "title": "2026 창의예술주간 둥둥제",
-      "area": "서울특별시 영등포구",
-      "location": {
-        "latitude": 37.5377566064273,
-        "longitude": 126.895933074407
-      },
-      "distanceKm": 8,
-      "dateLabel": "11.13–11.28",
-      "startDate": "2026-11-13",
-      "endDate": "2026-11-28",
-      "price": "무료",
-      "priceDetail": "무료",
-      "themes": [
-        "culture"
-      ],
-      "fit": "문화 산책·주말 나들이",
-      "summary": "지역 축제 · 세부 프로그램과 참여 조건은 공식 안내에서 확인해 주세요.",
-      "program": "지역 축제 · 세부 프로그램과 참여 조건은 공식 안내에서 확인해 주세요.",
-      "visitTip": "날씨나 현장 상황에 따라 일정이 바뀔 수 있어 출발 전 공식 공지를 확인해 주세요.",
-      "venue": "YDP창의예술교육센터",
-      "hours": "운영 시간은 공식 공지 확인",
-      "accent": "#B2763D",
-      "tint": "#F8EFE4",
-      "emoji": "🎭",
-      "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=970",
-      "sourceName": "서울시 펀서울",
-      "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=970",
-      "lastCheckedAt": "2026-11-27T21:08:49.458Z",
-      "sourceUpdatedAt": null,
-      "evidenceUrls": [
-        "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=970"
-      ],
-      "officialImageUrl": null,
-      "editorialVerifiedAt": null,
-      "visitFacts": [
-        {
-          "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=970",
-          "checkedAt": "2026-11-27",
-          "validThrough": "2026-11-28",
-          "eventStartDate": "2026-11-13",
-          "eventEndDate": "2026-11-28",
-          "kind": "hours",
-          "text": "화-금 10:30~20:00 / 토 10:30~19:00"
-        },
-        {
-          "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=970",
-          "checkedAt": "2026-11-27",
-          "validThrough": "2026-11-28",
-          "eventStartDate": "2026-11-13",
-          "eventEndDate": "2026-11-28",
-          "kind": "audience",
-          "text": "누구나"
-        }
-      ],
       "featured": false
     },
     {
@@ -702,7 +586,7 @@
       "officialUrl": "https://soomyland.com/main/main.php",
       "sourceName": "대한민국 구석구석 축제",
       "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=ee90ecd1-8a54-4858-ac6d-b95e7f8d113a",
-      "lastCheckedAt": "2026-11-27T21:08:49.458Z",
+      "lastCheckedAt": "2026-11-28T21:12:58.451Z",
       "sourceUpdatedAt": "2026-11-19",
       "evidenceUrls": [
         "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=ee90ecd1-8a54-4858-ac6d-b95e7f8d113a",
@@ -742,7 +626,7 @@
       "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=987",
       "sourceName": "서울시 펀서울",
       "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=987",
-      "lastCheckedAt": "2026-11-27T21:08:49.458Z",
+      "lastCheckedAt": "2026-11-28T21:12:58.451Z",
       "sourceUpdatedAt": null,
       "evidenceUrls": [
         "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=987"
@@ -752,8 +636,8 @@
       "visitFacts": [
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=987",
-          "checkedAt": "2026-11-27",
-          "validThrough": "2026-12-03",
+          "checkedAt": "2026-11-28",
+          "validThrough": "2026-12-04",
           "eventStartDate": "2026-11-17",
           "eventEndDate": "2027-01-03",
           "kind": "hours",
@@ -761,8 +645,8 @@
         },
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=987",
-          "checkedAt": "2026-11-27",
-          "validThrough": "2026-12-03",
+          "checkedAt": "2026-11-28",
+          "validThrough": "2026-12-04",
           "eventStartDate": "2026-11-17",
           "eventEndDate": "2027-01-03",
           "kind": "audience",
@@ -803,7 +687,7 @@
       "officialUrl": "https://dongjangkun.com/index.php",
       "sourceName": "대한민국 구석구석 축제",
       "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=fa0210d0-c2ce-4388-ae6e-bf81716018c9",
-      "lastCheckedAt": "2026-11-27T21:08:49.458Z",
+      "lastCheckedAt": "2026-11-28T21:12:58.451Z",
       "sourceUpdatedAt": "2026-11-26",
       "evidenceUrls": [
         "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=fa0210d0-c2ce-4388-ae6e-bf81716018c9",
@@ -843,7 +727,7 @@
       "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=386",
       "sourceName": "서울시 펀서울",
       "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=386",
-      "lastCheckedAt": "2026-11-27T21:08:49.458Z",
+      "lastCheckedAt": "2026-11-28T21:12:58.451Z",
       "sourceUpdatedAt": null,
       "evidenceUrls": [
         "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=386"
@@ -853,8 +737,8 @@
       "visitFacts": [
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=386",
-          "checkedAt": "2026-11-27",
-          "validThrough": "2026-12-03",
+          "checkedAt": "2026-11-28",
+          "validThrough": "2026-12-04",
           "eventStartDate": "2026-11-26",
           "eventEndDate": "2026-12-09",
           "kind": "hours",
@@ -892,7 +776,7 @@
       "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=489",
       "sourceName": "서울시 펀서울",
       "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=489",
-      "lastCheckedAt": "2026-11-27T21:08:49.458Z",
+      "lastCheckedAt": "2026-11-28T21:12:58.451Z",
       "sourceUpdatedAt": null,
       "evidenceUrls": [
         "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=489"
@@ -902,8 +786,8 @@
       "visitFacts": [
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=489",
-          "checkedAt": "2026-11-27",
-          "validThrough": "2026-12-03",
+          "checkedAt": "2026-11-28",
+          "validThrough": "2026-12-04",
           "eventStartDate": "2026-11-27",
           "eventEndDate": "2026-12-28",
           "kind": "hours",
@@ -911,8 +795,8 @@
         },
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=489",
-          "checkedAt": "2026-11-27",
-          "validThrough": "2026-12-03",
+          "checkedAt": "2026-11-28",
+          "validThrough": "2026-12-04",
           "eventStartDate": "2026-11-27",
           "eventEndDate": "2026-12-28",
           "kind": "audience",
@@ -951,7 +835,7 @@
       "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=441",
       "sourceName": "서울시 펀서울",
       "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=441",
-      "lastCheckedAt": "2026-11-27T21:08:49.458Z",
+      "lastCheckedAt": "2026-11-28T21:12:58.451Z",
       "sourceUpdatedAt": null,
       "evidenceUrls": [
         "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=441"
@@ -961,8 +845,8 @@
       "visitFacts": [
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=441",
-          "checkedAt": "2026-11-27",
-          "validThrough": "2026-12-03",
+          "checkedAt": "2026-11-28",
+          "validThrough": "2026-12-04",
           "eventStartDate": "2026-12-03",
           "eventEndDate": "2026-12-13",
           "kind": "hours",
@@ -970,8 +854,8 @@
         },
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=441",
-          "checkedAt": "2026-11-27",
-          "validThrough": "2026-12-03",
+          "checkedAt": "2026-11-28",
+          "validThrough": "2026-12-04",
           "eventStartDate": "2026-12-03",
           "eventEndDate": "2026-12-13",
           "kind": "audience",
@@ -1009,7 +893,7 @@
       "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=990",
       "sourceName": "서울시 펀서울",
       "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=990",
-      "lastCheckedAt": "2026-11-27T21:08:49.458Z",
+      "lastCheckedAt": "2026-11-28T21:12:58.451Z",
       "sourceUpdatedAt": null,
       "evidenceUrls": [
         "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=990"
@@ -1019,8 +903,8 @@
       "visitFacts": [
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=990",
-          "checkedAt": "2026-11-27",
-          "validThrough": "2026-12-03",
+          "checkedAt": "2026-11-28",
+          "validThrough": "2026-12-04",
           "eventStartDate": "2026-12-04",
           "eventEndDate": "2026-12-04",
           "kind": "hours",
@@ -1028,8 +912,8 @@
         },
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=990",
-          "checkedAt": "2026-11-27",
-          "validThrough": "2026-12-03",
+          "checkedAt": "2026-11-28",
+          "validThrough": "2026-12-04",
           "eventStartDate": "2026-12-04",
           "eventEndDate": "2026-12-04",
           "kind": "audience",
@@ -1067,7 +951,7 @@
       "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=988",
       "sourceName": "서울시 펀서울",
       "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=988",
-      "lastCheckedAt": "2026-11-27T21:08:49.458Z",
+      "lastCheckedAt": "2026-11-28T21:12:58.451Z",
       "sourceUpdatedAt": null,
       "evidenceUrls": [
         "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=988"
@@ -1077,8 +961,8 @@
       "visitFacts": [
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=988",
-          "checkedAt": "2026-11-27",
-          "validThrough": "2026-12-03",
+          "checkedAt": "2026-11-28",
+          "validThrough": "2026-12-04",
           "eventStartDate": "2026-12-05",
           "eventEndDate": "2026-12-05",
           "kind": "hours",
@@ -1086,8 +970,8 @@
         },
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=988",
-          "checkedAt": "2026-11-27",
-          "validThrough": "2026-12-03",
+          "checkedAt": "2026-11-28",
+          "validThrough": "2026-12-04",
           "eventStartDate": "2026-12-05",
           "eventEndDate": "2026-12-05",
           "kind": "audience",
@@ -1126,7 +1010,7 @@
       "officialUrl": "https://www.moveseoul.kr/?utm_source=ig&utm_medium=social&utm_content=link_in_bio",
       "sourceName": "대한민국 구석구석 축제",
       "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=688a3c80-7d7b-44f0-94f9-bc35d8da095c",
-      "lastCheckedAt": "2026-11-27T21:08:49.458Z",
+      "lastCheckedAt": "2026-11-28T21:12:58.451Z",
       "sourceUpdatedAt": "2026-11-26",
       "evidenceUrls": [
         "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=688a3c80-7d7b-44f0-94f9-bc35d8da095c",
@@ -1167,7 +1051,7 @@
       "officialUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=bcd79254-697d-47f5-a408-e022f0e9f7fd",
       "sourceName": "대한민국 구석구석 축제",
       "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=bcd79254-697d-47f5-a408-e022f0e9f7fd",
-      "lastCheckedAt": "2026-11-27T21:08:49.458Z",
+      "lastCheckedAt": "2026-11-28T21:12:58.451Z",
       "sourceUpdatedAt": "2026-11-12",
       "evidenceUrls": [
         "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=bcd79254-697d-47f5-a408-e022f0e9f7fd",
@@ -1208,7 +1092,7 @@
       "officialUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=8e3215e7-02ad-488a-997d-979b2b8b682f",
       "sourceName": "대한민국 구석구석 축제",
       "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=8e3215e7-02ad-488a-997d-979b2b8b682f",
-      "lastCheckedAt": "2026-11-27T21:08:49.458Z",
+      "lastCheckedAt": "2026-11-28T21:12:58.451Z",
       "sourceUpdatedAt": "2026-11-12",
       "evidenceUrls": [
         "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=8e3215e7-02ad-488a-997d-979b2b8b682f",
@@ -1247,7 +1131,7 @@
       "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=989",
       "sourceName": "서울시 펀서울",
       "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=989",
-      "lastCheckedAt": "2026-11-27T21:08:49.458Z",
+      "lastCheckedAt": "2026-11-28T21:12:58.451Z",
       "sourceUpdatedAt": null,
       "evidenceUrls": [
         "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=989"
@@ -1257,8 +1141,8 @@
       "visitFacts": [
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=989",
-          "checkedAt": "2026-11-27",
-          "validThrough": "2026-12-03",
+          "checkedAt": "2026-11-28",
+          "validThrough": "2026-12-04",
           "eventStartDate": "2026-12-11",
           "eventEndDate": "2026-12-20",
           "kind": "hours",
@@ -1266,8 +1150,8 @@
         },
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=989",
-          "checkedAt": "2026-11-27",
-          "validThrough": "2026-12-03",
+          "checkedAt": "2026-11-28",
+          "validThrough": "2026-12-04",
           "eventStartDate": "2026-12-11",
           "eventEndDate": "2026-12-20",
           "kind": "audience",
@@ -1305,7 +1189,7 @@
       "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=372",
       "sourceName": "서울시 펀서울",
       "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=372",
-      "lastCheckedAt": "2026-11-27T21:08:49.458Z",
+      "lastCheckedAt": "2026-11-28T21:12:58.451Z",
       "sourceUpdatedAt": null,
       "evidenceUrls": [
         "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=372"
@@ -1344,7 +1228,7 @@
       "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=373",
       "sourceName": "서울시 펀서울",
       "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=373",
-      "lastCheckedAt": "2026-11-27T21:08:49.458Z",
+      "lastCheckedAt": "2026-11-28T21:12:58.451Z",
       "sourceUpdatedAt": null,
       "evidenceUrls": [
         "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=373"
@@ -1383,7 +1267,7 @@
       "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=984",
       "sourceName": "서울시 펀서울",
       "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=984",
-      "lastCheckedAt": "2026-11-27T21:08:49.458Z",
+      "lastCheckedAt": "2026-11-28T21:12:58.451Z",
       "sourceUpdatedAt": null,
       "evidenceUrls": [
         "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=984"
@@ -1393,8 +1277,8 @@
       "visitFacts": [
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=984",
-          "checkedAt": "2026-11-27",
-          "validThrough": "2026-12-03",
+          "checkedAt": "2026-11-28",
+          "validThrough": "2026-12-04",
           "eventStartDate": "2026-12-11",
           "eventEndDate": "2027-01-10",
           "kind": "hours",
@@ -1402,8 +1286,8 @@
         },
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=984",
-          "checkedAt": "2026-11-27",
-          "validThrough": "2026-12-03",
+          "checkedAt": "2026-11-28",
+          "validThrough": "2026-12-04",
           "eventStartDate": "2026-12-11",
           "eventEndDate": "2027-01-10",
           "kind": "audience",
@@ -1442,7 +1326,7 @@
       "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=703",
       "sourceName": "서울시 펀서울",
       "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=703",
-      "lastCheckedAt": "2026-11-27T21:08:49.458Z",
+      "lastCheckedAt": "2026-11-28T21:12:58.451Z",
       "sourceUpdatedAt": null,
       "evidenceUrls": [
         "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=703"
@@ -1452,8 +1336,8 @@
       "visitFacts": [
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=703",
-          "checkedAt": "2026-11-27",
-          "validThrough": "2026-12-03",
+          "checkedAt": "2026-11-28",
+          "validThrough": "2026-12-04",
           "eventStartDate": "2026-12-12",
           "eventEndDate": "2026-12-12",
           "kind": "hours",
@@ -1461,8 +1345,8 @@
         },
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=703",
-          "checkedAt": "2026-11-27",
-          "validThrough": "2026-12-03",
+          "checkedAt": "2026-11-28",
+          "validThrough": "2026-12-04",
           "eventStartDate": "2026-12-12",
           "eventEndDate": "2026-12-12",
           "kind": "audience",
@@ -1500,7 +1384,7 @@
       "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=452",
       "sourceName": "서울시 펀서울",
       "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=452",
-      "lastCheckedAt": "2026-11-27T21:08:49.458Z",
+      "lastCheckedAt": "2026-11-28T21:12:58.451Z",
       "sourceUpdatedAt": null,
       "evidenceUrls": [
         "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=452"
@@ -1539,7 +1423,7 @@
       "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=355",
       "sourceName": "서울시 펀서울",
       "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=355",
-      "lastCheckedAt": "2026-11-27T21:08:49.458Z",
+      "lastCheckedAt": "2026-11-28T21:12:58.451Z",
       "sourceUpdatedAt": null,
       "evidenceUrls": [
         "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=355"
@@ -1549,8 +1433,8 @@
       "visitFacts": [
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=355",
-          "checkedAt": "2026-11-27",
-          "validThrough": "2026-12-03",
+          "checkedAt": "2026-11-28",
+          "validThrough": "2026-12-04",
           "eventStartDate": "2026-12-18",
           "eventEndDate": "2027-02-09",
           "kind": "hours",
@@ -1588,7 +1472,7 @@
       "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=401",
       "sourceName": "서울시 펀서울",
       "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=401",
-      "lastCheckedAt": "2026-11-27T21:08:49.458Z",
+      "lastCheckedAt": "2026-11-28T21:12:58.451Z",
       "sourceUpdatedAt": null,
       "evidenceUrls": [
         "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=401"
@@ -1627,7 +1511,7 @@
       "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=336",
       "sourceName": "서울시 펀서울",
       "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=336",
-      "lastCheckedAt": "2026-11-27T21:08:49.458Z",
+      "lastCheckedAt": "2026-11-28T21:12:58.451Z",
       "sourceUpdatedAt": null,
       "evidenceUrls": [
         "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=336"
@@ -1666,7 +1550,7 @@
       "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=389",
       "sourceName": "서울시 펀서울",
       "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=389",
-      "lastCheckedAt": "2026-11-27T21:08:49.458Z",
+      "lastCheckedAt": "2026-11-28T21:12:58.451Z",
       "sourceUpdatedAt": null,
       "evidenceUrls": [
         "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=389"
