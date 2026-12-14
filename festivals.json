@@ -4,12 +4,53 @@
     "regionScope": "nationwide",
     "sourceName": "관광공사·지자체·문화포털",
     "sourceHomepage": "https://korean.visitkorea.or.kr/kfes/list/wntyFstvlList.do",
-    "lastCheckedAt": "2026-12-13T21:26:56.139Z",
-    "windowStart": "2026-12-14",
-    "windowEnd": "2027-01-28",
+    "lastCheckedAt": "2026-12-14T21:47:49.167Z",
+    "windowStart": "2026-12-15",
+    "windowEnd": "2027-01-29",
     "originLabel": "서울시청 기준"
   },
   "festivals": [
+    {
+      "id": "a311e2c1-1d8d-437b-bcc8-a88f23f3c205",
+      "title": "영주로와 시간여행 페스타",
+      "area": "경상북도 영주시",
+      "location": {
+        "latitude": 36.8261870667533,
+        "longitude": 128.6229178238
+      },
+      "distanceKm": 167,
+      "dateLabel": "12.19–12.20",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-20",
+      "price": "무료",
+      "priceDetail": "무료 (일부 상품 구매 비용 별도, 상권 소비 연계형 이벤트는 참여 조건 충족 시 이용 가능)",
+      "themes": [
+        "family",
+        "food",
+        "culture"
+      ],
+      "fit": "아이와 함께·가족 나들이",
+      "summary": "‘영주로와 시간여행 페스타’는 영주 원도심 자율상권의 역사와 문화, 상권의 특색을 바탕으로 과거와 현재, 미래를 경험할 수 있도록 기획된 상권 연계형 문화축제이다. 영주로 분수대 일원과 후생시장 등 원도심 상권을 중심으로 공간을 과거·현재·미래의 세 가지 테마로 구성하여 방문객이 골목과 상점을 직접 탐방하며 다양한 공연과 체험을 즐길 수 있도록 운영한다. 과거 구역에서는 추억의 골목놀이, 옛날 먹거리, 레트로 다방, 소원나무 등 세대 간 추억을 공유할 수 있는 프로그램을 운영하며, 현재 구역에서는 실팔찌 만들기, 모루인형 만들기, AI 오목 등 참여형 체험을 진행한다. 미래 구역에서는 AI 배지 만들기와 우주식량 및 미래식량 전시를 운영한다. 또한 영주로 상권 곳곳을 탐방하는 야외 방탈출 프로그램과 보물찾기, 영수증 이벤트, 복고댄스 배틀, 노래자랑, 버스킹 공연, 시간여행 콘서트 등 다양한 프로그램을 마련한다. 축제 공간에서 지역의 역사와 문화를 경험하고, 상권 내 다양한 먹거리와 즐길 거리를 만날 수 있는 상권 축제이다.",
+      "program": "1. 메인프로그램 - 시간상점 : 사라진 시간을 찾아라 영주로 상권 곳곳을 탐방하며 과거·현재·미래의 시간 조각을 찾는 야외 방탈출 프로그램 - 시간여행 콘서트 : 다양한 음악을 즐길 수 있는 무대 공연 - 춤신춤왕 : 복고댄스 배틀 및 관람객 참여형 랜덤플레이댄스 - 시간노래자랑 : 방문객이 직접 참여하는 노래 경연 프로그램 - 버스킹 공연 : 축제장 내 라이브 음악 공연 - 타임캡슐 매설식 : 시민들의 소원과 상권의 기록을 미래에 전하는 기념행사 2. 부대프로그램 1) 과거 구역 - 추억의 골목놀이터 : 딱지치기, 공기놀이, 제기차기, 고무줄놀이 등 추억의 놀이 체험 - 영주로 시간사진관 : 영주로의 옛 모습을 담은 사진 전시 및 골목 탐방 - 영주로 청춘다방 : 옛날 음악과 레트로 감성을 즐길 수 있는 휴식 공간 - 영주로 추억포차 : 따뜻한 어묵 등 겨울철 먹거리 판매 - 시간을 담는 소원나무 : 크리스마스 소원 오너먼트 작성 및 포토존 - 영주로 행운 전당포 : 고민을 맡기고 행운의 메시지를 받는 참여형 체험 - 도전! 추억의 퀴즈왕 : 추억의 초성퀴즈, 세대공감 퀴즈 및 미션 체험 - 영주로 시간여행 안내소 : 축제 안내, 영수증 사진 포토부스 및 포토월 운영 2) 현재 구역 - 영주로 지금상점 : 실팔찌 만들기, 모루인형 만들기, AI 오목 체험 3) 미래 구역간 - 영주로 미래연구소 : AI 배지 만들기, 우주식량 및 미래식량 전시 3. 소비자 참여 프로그램 - 영수증 한 장으로 만나는 행운! : 축제 기간 내 참여 점포 구매 영수증 인증을 통한 경품 증정 이벤트 - 보물찾기 영주로-또! : 영주로 상권 곳곳에 숨겨진 보물 스티커를 찾아 경품으로 교환하는 이벤트 - 시간선물 랜덤뽑기 : 야외 방탈출 미션 완료자를 대상으로 진행하는 경품 뽑기 이벤트 - 상권 소비 연계 경품 추첨 : 참여 점포에서 3만 원 이상 소비한 방문객을 대상으로 금 2돈, 생활가전 등 경품 추첨 진행",
+      "visitTip": "날씨나 현장 상황에 따라 일정이 바뀔 수 있어 출발 전 공식 공지를 확인해 주세요.",
+      "venue": "경상북도 영주시 영주로215번길 5-3 (영주동) 빨강인형극장 영주로 분수대 일원 및 자율상권구역",
+      "hours": "운영 시간은 공식 공지 확인",
+      "accent": "#6C63FF",
+      "tint": "#EEEAFE",
+      "emoji": "🎪",
+      "officialUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=a311e2c1-1d8d-437b-bcc8-a88f23f3c205",
+      "sourceName": "대한민국 구석구석 축제",
+      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=a311e2c1-1d8d-437b-bcc8-a88f23f3c205",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
+      "sourceUpdatedAt": "2026-12-14",
+      "evidenceUrls": [
+        "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=a311e2c1-1d8d-437b-bcc8-a88f23f3c205",
+        "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/a311e2c1-1d8d-437b-bcc8-a88f23f3c205_3.png"
+      ],
+      "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/a311e2c1-1d8d-437b-bcc8-a88f23f3c205_3.png",
+      "editorialVerifiedAt": null,
+      "featured": false
+    },
     {
       "id": "funseoul-987",
       "title": "커튼 콜 가든 겨울시즌",
@@ -39,7 +80,7 @@
       "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=987",
       "sourceName": "서울시 펀서울",
       "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=987",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
       "sourceUpdatedAt": null,
       "evidenceUrls": [
         "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=987"
@@ -49,8 +90,8 @@
       "visitFacts": [
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=987",
-          "checkedAt": "2026-12-13",
-          "validThrough": "2026-12-19",
+          "checkedAt": "2026-12-14",
+          "validThrough": "2026-12-20",
           "eventStartDate": "2026-11-17",
           "eventEndDate": "2027-01-03",
           "kind": "hours",
@@ -58,12 +99,70 @@
         },
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=987",
-          "checkedAt": "2026-12-13",
-          "validThrough": "2026-12-19",
+          "checkedAt": "2026-12-14",
+          "validThrough": "2026-12-20",
           "eventStartDate": "2026-11-17",
           "eventEndDate": "2027-01-03",
           "kind": "audience",
           "text": "전체 관람 가능"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "id": "funseoul-489",
+      "title": "2026 마곡위시빌리지",
+      "area": "서울특별시 강서구",
+      "location": {
+        "latitude": 37.5597387055877,
+        "longitude": 126.83652398847
+      },
+      "distanceKm": 12,
+      "dateLabel": "11.27–12.28",
+      "startDate": "2026-11-27",
+      "endDate": "2026-12-28",
+      "price": "무료",
+      "priceDetail": "무료",
+      "themes": [
+        "culture"
+      ],
+      "fit": "문화 산책·주말 나들이",
+      "summary": "지역 축제 · 세부 프로그램과 참여 조건은 공식 안내에서 확인해 주세요.",
+      "program": "지역 축제 · 세부 프로그램과 참여 조건은 공식 안내에서 확인해 주세요.",
+      "visitTip": "날씨나 현장 상황에 따라 일정이 바뀔 수 있어 출발 전 공식 공지를 확인해 주세요.",
+      "venue": "마곡문화거리(발산역 1번 출구 앞 광장)",
+      "hours": "운영 시간은 공식 공지 확인",
+      "accent": "#B2763D",
+      "tint": "#F8EFE4",
+      "emoji": "🎭",
+      "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=489",
+      "sourceName": "서울시 펀서울",
+      "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=489",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
+      "sourceUpdatedAt": null,
+      "evidenceUrls": [
+        "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=489"
+      ],
+      "officialImageUrl": null,
+      "editorialVerifiedAt": null,
+      "visitFacts": [
+        {
+          "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=489",
+          "checkedAt": "2026-12-14",
+          "validThrough": "2026-12-20",
+          "eventStartDate": "2026-11-27",
+          "eventEndDate": "2026-12-28",
+          "kind": "hours",
+          "text": "12월"
+        },
+        {
+          "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=489",
+          "checkedAt": "2026-12-14",
+          "validThrough": "2026-12-20",
+          "eventStartDate": "2026-11-27",
+          "eventEndDate": "2026-12-28",
+          "kind": "audience",
+          "text": "누구나"
         }
       ],
       "featured": false
@@ -100,115 +199,13 @@
       "officialUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=5566887b-8ff4-4113-aead-f6f1273daa34",
       "sourceName": "대한민국 구석구석 축제",
       "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=5566887b-8ff4-4113-aead-f6f1273daa34",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
       "sourceUpdatedAt": "2026-11-30",
       "evidenceUrls": [
         "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=5566887b-8ff4-4113-aead-f6f1273daa34",
         "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/5566887b-8ff4-4113-aead-f6f1273daa34_3.jpg"
       ],
       "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/5566887b-8ff4-4113-aead-f6f1273daa34_3.jpg",
-      "editorialVerifiedAt": null,
-      "featured": false
-    },
-    {
-      "id": "funseoul-489",
-      "title": "2026 마곡위시빌리지",
-      "area": "서울특별시 강서구",
-      "location": {
-        "latitude": 37.5597387055877,
-        "longitude": 126.83652398847
-      },
-      "distanceKm": 12,
-      "dateLabel": "11.27–12.28",
-      "startDate": "2026-11-27",
-      "endDate": "2026-12-28",
-      "price": "무료",
-      "priceDetail": "무료",
-      "themes": [
-        "culture"
-      ],
-      "fit": "문화 산책·주말 나들이",
-      "summary": "지역 축제 · 세부 프로그램과 참여 조건은 공식 안내에서 확인해 주세요.",
-      "program": "지역 축제 · 세부 프로그램과 참여 조건은 공식 안내에서 확인해 주세요.",
-      "visitTip": "날씨나 현장 상황에 따라 일정이 바뀔 수 있어 출발 전 공식 공지를 확인해 주세요.",
-      "venue": "마곡문화거리(발산역 1번 출구 앞 광장)",
-      "hours": "운영 시간은 공식 공지 확인",
-      "accent": "#B2763D",
-      "tint": "#F8EFE4",
-      "emoji": "🎭",
-      "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=489",
-      "sourceName": "서울시 펀서울",
-      "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=489",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
-      "sourceUpdatedAt": null,
-      "evidenceUrls": [
-        "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=489"
-      ],
-      "officialImageUrl": null,
-      "editorialVerifiedAt": null,
-      "visitFacts": [
-        {
-          "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=489",
-          "checkedAt": "2026-12-13",
-          "validThrough": "2026-12-19",
-          "eventStartDate": "2026-11-27",
-          "eventEndDate": "2026-12-28",
-          "kind": "hours",
-          "text": "12월"
-        },
-        {
-          "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=489",
-          "checkedAt": "2026-12-13",
-          "validThrough": "2026-12-19",
-          "eventStartDate": "2026-11-27",
-          "eventEndDate": "2026-12-28",
-          "kind": "audience",
-          "text": "누구나"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "3e01f08f-0d81-473e-9e41-338253f60c6f",
-      "title": "대천겨울바다사랑축제",
-      "area": "충청남도 보령시",
-      "location": {
-        "latitude": 36.31499302381065,
-        "longitude": 126.5134166434419
-      },
-      "distanceKm": 145,
-      "dateLabel": "12.24–12.27",
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-27",
-      "price": "무료",
-      "priceDetail": "입장료 무료(일부 프로그램 유료)",
-      "themes": [
-        "family",
-        "food",
-        "night",
-        "nature",
-        "culture"
-      ],
-      "fit": "아이와 함께·가족 나들이",
-      "summary": "‘사랑, 빛 그리고 바다’를 주제로 펼쳐지는 대천겨울바다사랑축제는 겨울밤의 대천바다를 아름다운 빛으로 물들이고, 연인과 가족이 함께 즐길 수 있는 다채로운 체험과 공연 프로그램을 선보이는 보령의 대표 겨울축제이다. 야간경관조명 점등식을 시작으로 대천해수욕장 앞 머드광장 일원에서는 겨울밤의 낭만을 더하는 야간경관조명이 펼쳐지며, 크리스마스 소품 만들기, 족욕체험, 먹거리 등 다양한 체험과 즐길 거리를 제공한다. 주요 프로그램으로는 크리스마스의 설렘 속 새로운 인연을 만나는 로테이션 소개팅 ‘솔로다방’, 가족과 함께 특별한 추억을 만드는 ‘패블리투어’, 사랑하는 연인과 낭만적인 시간을 보내는 ‘러블리투어’, 어린이들을 위한 ‘키즈데이’ 등이 마련되어 있다. 여기에 겨울밤의 낭만을 화려하게 장식할 ‘로맨틱 불꽃쇼’까지 더해져 방문객들에게 잊지 못할 겨울의 추억을 선사한다.",
-      "program": "1. 공식프로그램 - 야간경관시설 점등식 2. 공연프로그램 - '솔로다방:주파수 12.24MHz' 공연 *사전접수 모집 한정 - '러블리투어' 공연 *사전접수 이외 공연 무료 관람O - '패블리투어' 공연 *사전접수 이외 공연 무료 관람O - '키즈데이' 공연 *무료 관람O 3. 소비자 참여 프로그램 - 솔로다방:주파수 12.24MHz - 러블리투어 - 패블리투어 & 로맨틱불꽃쇼 4. 상설 체험 프로그램 - 소원지 달기 *무료 - 액운땔감 태우기 *무료 - 크리스마스 인생세컷 *무료 - 머드온(溫)더비치 족욕 체험 *유료 1000원 - 크리스마스 연 만들기 *유료 1000원 - 스노우 바람개비 만들기 *유료 1000원 - 바다줍줍 에코백 만들기 *유료 1000원 - 스노우 BBQ체험 & 불화로 알밤 구워먹기 *유료(개별 상이) - 산타 슬라이드 *무료 5. 야간경관조명시설 - 2026. 12. 24.(목) ~ 2026. 1. 10.(일) / 19일간",
-      "visitTip": "야간 운영 시간과 마지막 입장 시간을 공식 공지에서 확인해 주세요.",
-      "venue": "충청남도 보령시 고잠2길 55 (신흑동) 보령머드테마파크, 머드광장",
-      "hours": "운영 시간은 공식 공지 확인",
-      "accent": "#6C63FF",
-      "tint": "#EEEAFE",
-      "emoji": "🎪",
-      "officialUrl": "https://www.mudfestival.or.kr/festival/event/list?level=2&menuNo=10",
-      "sourceName": "대한민국 구석구석 축제",
-      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=3e01f08f-0d81-473e-9e41-338253f60c6f",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
-      "sourceUpdatedAt": "2026-12-02",
-      "evidenceUrls": [
-        "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=3e01f08f-0d81-473e-9e41-338253f60c6f",
-        "https://www.mudfestival.or.kr/festival/event/list?level=2&menuNo=10",
-        "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/3e01f08f-0d81-473e-9e41-338253f60c6f_35.jpg"
-      ],
-      "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/3e01f08f-0d81-473e-9e41-338253f60c6f_35.jpg",
       "editorialVerifiedAt": null,
       "featured": false
     },
@@ -241,7 +238,7 @@
       "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=586",
       "sourceName": "서울시 펀서울",
       "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=586",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
       "sourceUpdatedAt": null,
       "evidenceUrls": [
         "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=586"
@@ -253,53 +250,12 @@
           "kind": "hours",
           "text": "점등식: 해누리11/27 17:00, 오목12/3 17:30(식전17:00~17:20), 가로12/18 17:30. 일일점등/소등시간 미확인",
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=586",
-          "checkedAt": "2026-12-13",
-          "validThrough": "2026-12-19",
+          "checkedAt": "2026-12-14",
+          "validThrough": "2026-12-20",
           "eventStartDate": "2026-11-27",
           "eventEndDate": "2027-02-12"
         }
       ],
-      "featured": false
-    },
-    {
-      "id": "0d50a35c-916b-4764-87cc-7a6545bfec14",
-      "title": "서천 마량진항 해넘이 해돋이 행사",
-      "area": "충청남도 서천군",
-      "location": {
-        "latitude": 36.1297476590109,
-        "longitude": 126.503686395821
-      },
-      "distanceKm": 165,
-      "dateLabel": "12.31–1.1",
-      "startDate": "2026-12-31",
-      "endDate": "2027-01-01",
-      "price": "무료",
-      "priceDetail": "무료",
-      "themes": [
-        "family",
-        "nature",
-        "culture"
-      ],
-      "fit": "아이와 함께·가족 나들이",
-      "summary": "서천 마량진항 해넘이 해돋이 행사는 충청남도 서천군 서면 마량진항 일원에서 매년 12월 31일부터 다음 해 1월 1일까지 개최되는 충남의 대표적인 겨울 축제이다. 마량진항은 독특한 해안 지형으로 인해 서해안에서도 일몰과 일출을 한곳에서 감상할 수 있는 관광명소이다. 한 해의 마지막 일몰과 새해 첫 일출을 중심으로 문화공연, 새해맞이 행사, 소원 기원 등 다양한 관광객 참여 프로그램이 진행되는 축제이다. 매년 전국 각지에서 관광객이 방문하는 서천군의 대표적인 연말연시 행사로, 지역의 해양관광자원과 자연경관을 알리고 겨울철 관광객 유치를 통한 지역경제 활성화를 도모하는 축제이다.",
-      "program": "1. 메인프로그램 - 새해맞이 불꽃놀이, 일출 맞이 행사, 지역 가수 공연 등 2. 부대프로그램 - 소원등·소원패달기, 떡국 나눔 행사, 신년 운세 이벤트, 포토존 조성 등",
-      "visitTip": "날씨나 현장 상황에 따라 일정이 바뀔 수 있어 출발 전 공식 공지를 확인해 주세요.",
-      "venue": "충청남도 서천군 서면 서인로 58",
-      "hours": "운영 시간은 공식 공지 확인",
-      "accent": "#6C63FF",
-      "tint": "#EEEAFE",
-      "emoji": "🎪",
-      "officialUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=0d50a35c-916b-4764-87cc-7a6545bfec14",
-      "sourceName": "대한민국 구석구석 축제",
-      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=0d50a35c-916b-4764-87cc-7a6545bfec14",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
-      "sourceUpdatedAt": "2026-12-03",
-      "evidenceUrls": [
-        "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=0d50a35c-916b-4764-87cc-7a6545bfec14",
-        "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/0d50a35c-916b-4764-87cc-7a6545bfec14_28.jpg"
-      ],
-      "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/0d50a35c-916b-4764-87cc-7a6545bfec14_28.jpg",
-      "editorialVerifiedAt": null,
       "featured": false
     },
     {
@@ -331,7 +287,7 @@
       "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=999",
       "sourceName": "서울시 펀서울",
       "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=999",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
       "sourceUpdatedAt": null,
       "evidenceUrls": [
         "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=999"
@@ -341,8 +297,8 @@
       "visitFacts": [
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=999",
-          "checkedAt": "2026-12-13",
-          "validThrough": "2026-12-19",
+          "checkedAt": "2026-12-14",
+          "validThrough": "2026-12-20",
           "eventStartDate": "2026-12-01",
           "eventEndDate": "2026-12-31",
           "kind": "hours",
@@ -350,8 +306,8 @@
         },
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=999",
-          "checkedAt": "2026-12-13",
-          "validThrough": "2026-12-19",
+          "checkedAt": "2026-12-14",
+          "validThrough": "2026-12-20",
           "eventStartDate": "2026-12-01",
           "eventEndDate": "2026-12-31",
           "kind": "audience",
@@ -391,7 +347,7 @@
       "officialUrl": "https://www.haeundae.go.kr/tour/index.do?menuCd=DOM_000000309006000000",
       "sourceName": "대한민국 구석구석 축제",
       "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=b3b7a23c-c7f6-45db-930a-b139e4d8cd9f",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
       "sourceUpdatedAt": "2026-11-13",
       "evidenceUrls": [
         "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=b3b7a23c-c7f6-45db-930a-b139e4d8cd9f",
@@ -403,61 +359,19 @@
       "featured": false
     },
     {
-      "id": "2e5f5bc5-e355-4c8a-95c1-9bf95e72d43e",
-      "title": "상주곶감축제",
-      "area": "경상북도 상주시",
+      "id": "3e01f08f-0d81-473e-9e41-338253f60c6f",
+      "title": "대천겨울바다사랑축제",
+      "area": "충청남도 보령시",
       "location": {
-        "latitude": 36.4214275526734,
-        "longitude": 128.179430603195
+        "latitude": 36.31499302381065,
+        "longitude": 126.5134166434419
       },
-      "distanceKm": 166,
-      "dateLabel": "1.22–1.24",
-      "startDate": "2027-01-22",
-      "endDate": "2027-01-24",
+      "distanceKm": 145,
+      "dateLabel": "12.24–12.27",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-27",
       "price": "무료",
-      "priceDetail": "무료",
-      "themes": [
-        "family",
-        "food",
-        "culture"
-      ],
-      "fit": "아이와 함께·가족 나들이",
-      "summary": "달콤한 곶감과 따뜻한 겨울 추억이 함께하는 ‘2027 상주곶감축제’가 2027년 1월 22일부터 24일까지 3일간 태평성대 경상감영공원에서 개최된다. 전국 최대 곶감 생산지인 상주는 오랜 역사와 전통을 간직한 곶감의 본고장으로, 국가중요농업유산으로 지정된 전통 곶감농업의 가치를 계승하고 있다. 이번 축제에서는 우수한 품질과 깊은 풍미를 자랑하는 명품 상주곶감을 직접 맛보고 합리적인 가격에 구매할 수 있으며, 곶감을 활용한 다양한 먹거리와 이색 디저트도 만나볼 수 있다. 특히 얼음썰매, 연날리기, 곶감따기 체험, 어린이 극장 등 겨울철 가족 단위 방문객을 위한 다채로운 체험 프로그램과 문화예술 공연, 겨울 먹거리 등을 마련하여 남녀노소 누구나 즐길 수 있는 풍성한 축제를 선보일 예정이다. 특산물 축제를 넘어 상주를 대표하는 겨울축제로 도약하는 2027 상주곶감축제에서 가족, 친구, 연인과 함께 상주곶감의 달콤한 매력을 느끼고 잊지 못할 겨울 추억을 간직할 수 있다.",
-      "program": "1. 메인프로그램 - 개막식, 축하공연, 임금님 진상재현 행사(퍼레이드) 2. 부대프로그램 - 특별곶감판매장 운영 등 전시․판매 행사, 상주곶감 특별경매, 라이브커머스 등 운영 3. 소비자 참여 프로그램 - 얼음썰매장, 어린이극장, '상상'놀이터, '주도'놀이터 4. 기타 내용 - 기타 체험․참여프로그램 등",
-      "visitTip": "날씨나 현장 상황에 따라 일정이 바뀔 수 있어 출발 전 공식 공지를 확인해 주세요.",
-      "venue": "경상북도 상주시 삼백로 323 (복룡동) 태평성대 경상감영공원",
-      "hours": "운영 시간은 공식 공지 확인",
-      "accent": "#6C63FF",
-      "tint": "#EEEAFE",
-      "emoji": "🎪",
-      "officialUrl": "https://www.sangju.go.kr/gotgamfestival/",
-      "sourceName": "대한민국 구석구석 축제",
-      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=2e5f5bc5-e355-4c8a-95c1-9bf95e72d43e",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
-      "sourceUpdatedAt": "2026-12-02",
-      "evidenceUrls": [
-        "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=2e5f5bc5-e355-4c8a-95c1-9bf95e72d43e",
-        "https://www.sangju.go.kr/gotgamfestival/",
-        "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/2e5f5bc5-e355-4c8a-95c1-9bf95e72d43e_14.jpg"
-      ],
-      "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/2e5f5bc5-e355-4c8a-95c1-9bf95e72d43e_14.jpg",
-      "editorialVerifiedAt": null,
-      "featured": false
-    },
-    {
-      "id": "15ebe04e-d5b7-4b9f-8072-ff5b14d4cc61",
-      "title": "겨울공주 군밤축제",
-      "area": "충청남도 공주시",
-      "location": {
-        "latitude": 36.47024551977537,
-        "longitude": 127.12753885566673
-      },
-      "distanceKm": 123,
-      "dateLabel": "1.20–1.24",
-      "startDate": "2027-01-20",
-      "endDate": "2027-01-24",
-      "price": "무료",
-      "priceDetail": "무료",
+      "priceDetail": "입장료 무료(일부 프로그램 유료)",
       "themes": [
         "family",
         "food",
@@ -466,25 +380,25 @@
         "culture"
       ],
       "fit": "아이와 함께·가족 나들이",
-      "summary": "공주시의 대표 특산품인 공주알밤을 활용한 중부권 대표 겨울축제 ‘겨울공주 군밤축제’가 ‘불타는 밤, 달콤한 공주’를 주제로 2027년 1월 20일(수)부터 24일(일)까지 5일간 금강신관공원 및 미르섬에서 개최된다. 대표 프로그램으로는 지름 2m의 대형 화로에서 알밤뜰망을 이용해 품질 좋은 공주알밤을 직접 구워 먹는 ‘대형화로체험’, 공주에서 생산된 지역 농·축산물을 그릴에 구워 맛볼 수 있는 ‘공주 군밤 그릴존’, 눈썰매와 회전썰매 등 다양한 눈놀이를 즐길 수 있는 ‘겨울공주 눈꽃왕국’ 등 다채로운 볼거리와 즐길 거리가 마련되어 있다.",
-      "program": "1. 체험 프로그램 - 대형화로체험, 공주군밤 그릴존, 겨울공주눈꽃왕국, 알밤과 놀아밤 !, 추억의 오락실 등 2. 이벤트 프로그램 - 군밤장수를 찾아라 !, 불타는 군밤타임, 인생세컷 ? 군밤세컷 ! 3. 공연 프로그램 - 주무대 공연, 지역예술인 공연 4. 판매 및 홍보 프로그램 - 공주 알밤·가공식품·한우, 먹거리 장터, 푸드트럭, 농·특산품, 공주시굿즈홍보관",
+      "summary": "‘사랑, 빛 그리고 바다’를 주제로 펼쳐지는 대천겨울바다사랑축제는 겨울밤의 대천바다를 아름다운 빛으로 물들이고, 연인과 가족이 함께 즐길 수 있는 다채로운 체험과 공연 프로그램을 선보이는 보령의 대표 겨울축제이다. 야간경관조명 점등식을 시작으로 대천해수욕장 앞 머드광장 일원에서는 겨울밤의 낭만을 더하는 야간경관조명이 펼쳐지며, 크리스마스 소품 만들기, 족욕체험, 먹거리 등 다양한 체험과 즐길 거리를 제공한다. 주요 프로그램으로는 크리스마스의 설렘 속 새로운 인연을 만나는 로테이션 소개팅 ‘솔로다방’, 가족과 함께 특별한 추억을 만드는 ‘패블리투어’, 사랑하는 연인과 낭만적인 시간을 보내는 ‘러블리투어’, 어린이들을 위한 ‘키즈데이’ 등이 마련되어 있다. 여기에 겨울밤의 낭만을 화려하게 장식할 ‘로맨틱 불꽃쇼’까지 더해져 방문객들에게 잊지 못할 겨울의 추억을 선사한다.",
+      "program": "1. 공식프로그램 - 야간경관시설 점등식 2. 공연프로그램 - '솔로다방:주파수 12.24MHz' 공연 *사전접수 모집 한정 - '러블리투어' 공연 *사전접수 이외 공연 무료 관람O - '패블리투어' 공연 *사전접수 이외 공연 무료 관람O - '키즈데이' 공연 *무료 관람O 3. 소비자 참여 프로그램 - 솔로다방:주파수 12.24MHz - 러블리투어 - 패블리투어 & 로맨틱불꽃쇼 4. 상설 체험 프로그램 - 소원지 달기 *무료 - 액운땔감 태우기 *무료 - 크리스마스 인생세컷 *무료 - 머드온(溫)더비치 족욕 체험 *유료 1000원 - 크리스마스 연 만들기 *유료 1000원 - 스노우 바람개비 만들기 *유료 1000원 - 바다줍줍 에코백 만들기 *유료 1000원 - 스노우 BBQ체험 & 불화로 알밤 구워먹기 *유료(개별 상이) - 산타 슬라이드 *무료 5. 야간경관조명시설 - 2026. 12. 24.(목) ~ 2026. 1. 10.(일) / 19일간",
       "visitTip": "야간 운영 시간과 마지막 입장 시간을 공식 공지에서 확인해 주세요.",
-      "venue": "충청남도 공주시 금벽로 368 (신관동) 공주금강신관공원 및 미르섬",
+      "venue": "충청남도 보령시 고잠2길 55 (신흑동) 보령머드테마파크, 머드광장",
       "hours": "운영 시간은 공식 공지 확인",
       "accent": "#6C63FF",
       "tint": "#EEEAFE",
       "emoji": "🎪",
-      "officialUrl": "https://www.gongjugunbam.com/",
+      "officialUrl": "https://www.mudfestival.or.kr/festival/event/list?level=2&menuNo=10",
       "sourceName": "대한민국 구석구석 축제",
-      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=15ebe04e-d5b7-4b9f-8072-ff5b14d4cc61",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
-      "sourceUpdatedAt": "2026-11-30",
+      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=3e01f08f-0d81-473e-9e41-338253f60c6f",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
+      "sourceUpdatedAt": "2026-12-02",
       "evidenceUrls": [
-        "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=15ebe04e-d5b7-4b9f-8072-ff5b14d4cc61",
-        "https://www.gongjugunbam.com/",
-        "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/15ebe04e-d5b7-4b9f-8072-ff5b14d4cc61_27.jpg"
+        "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=3e01f08f-0d81-473e-9e41-338253f60c6f",
+        "https://www.mudfestival.or.kr/festival/event/list?level=2&menuNo=10",
+        "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/3e01f08f-0d81-473e-9e41-338253f60c6f_35.jpg"
       ],
-      "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/15ebe04e-d5b7-4b9f-8072-ff5b14d4cc61_27.jpg",
+      "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/3e01f08f-0d81-473e-9e41-338253f60c6f_35.jpg",
       "editorialVerifiedAt": null,
       "featured": false
     },
@@ -519,7 +433,7 @@
       "officialUrl": "https://www.pajucf.or.kr/business/02_4.php",
       "sourceName": "대한민국 구석구석 축제",
       "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=5731ca2a-5bab-4148-94d2-556f59dd0a69",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
       "sourceUpdatedAt": "2026-10-20",
       "evidenceUrls": [
         "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=5731ca2a-5bab-4148-94d2-556f59dd0a69",
@@ -561,7 +475,7 @@
       "officialUrl": "https://gangnameyes.com/event/festival",
       "sourceName": "대한민국 구석구석 축제",
       "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=1a902161-320a-4f24-9c9a-80fe5f46c340",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
       "sourceUpdatedAt": "2026-12-04",
       "evidenceUrls": [
         "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=1a902161-320a-4f24-9c9a-80fe5f46c340",
@@ -569,48 +483,6 @@
         "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/1a902161-320a-4f24-9c9a-80fe5f46c340_24.jpg"
       ],
       "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/1a902161-320a-4f24-9c9a-80fe5f46c340_24.jpg",
-      "editorialVerifiedAt": null,
-      "featured": false
-    },
-    {
-      "id": "79dfeea3-fbe9-4033-b9c5-2b2a8178db83",
-      "title": "간절곶 해맞이",
-      "area": "울산광역시 울주군",
-      "location": {
-        "latitude": 35.359132,
-        "longitude": 129.36189
-      },
-      "distanceKm": 325,
-      "dateLabel": "12.31–1.1",
-      "startDate": "2026-12-31",
-      "endDate": "2027-01-01",
-      "price": "무료",
-      "priceDetail": "무료",
-      "themes": [
-        "family",
-        "night",
-        "nature"
-      ],
-      "fit": "아이와 함께·가족 나들이",
-      "summary": "한반도에서 새해 첫 해를 가장 빠르게 맞이하는 일출 명소, 울산 울주군 간절곶에서 열리는 해맞이 행사이다. 간절곶은 한반도에서 해가 일찍 떠오르는 대표적인 해맞이 명소로, 탁 트인 동해 바다와 아름다운 해안 풍경이 어우러진 관광명소이다. 거대한 소망우체통과 간절곶 등대, 이국적인 풍차 등 다양한 볼거리가 있어 사계절 내내 관광객들의 발길이 이어지는 곳이다. 2027년 새해 첫날, 간절곶에서는 희망찬 새해의 시작을 알리는 다채로운 해맞이 프로그램과 함께 밤하늘을 화려하게 수놓는 대규모 드론쇼 등 특별한 볼거리가 펼쳐질 예정이다. 동해 수평선 너머로 떠오르는 붉은 태양을 바라보며 새해 소망을 기원하고, 가족과 연인, 소중한 사람들과 함께 새해의 희망과 설렘을 나누는 특별한 시간이다. 새로운 시작과 희망을 만나는 곳, 대한민국 대표 해맞이 명소 간절곶에서 맞이하는 2027년 새해의 첫 순간이다.",
-      "program": "1. 메인프로그램 - 간절곶, 한반도의 첫아침을 열다(드론쇼, 불꽃쇼) - 해맞이 퍼포먼스 - 송년콘서트 2. 부대프로그램 - 새해 떡국 나눔, 체험부스, 울주홍보관 등 3. 편의프로그램 - 방한텐트 운영",
-      "visitTip": "야간 운영 시간과 마지막 입장 시간을 공식 공지에서 확인해 주세요.",
-      "venue": "울산광역시 울주군 서생면 대송리 간절곶",
-      "hours": "운영 시간은 공식 공지 확인",
-      "accent": "#6C63FF",
-      "tint": "#EEEAFE",
-      "emoji": "🎪",
-      "officialUrl": "https://www.ucf.or.kr:478/culturearts/pe_detail.html?pfmIng=1&p_idx=1720&s_idx=&p_kind=&b_id=ucf=",
-      "sourceName": "대한민국 구석구석 축제",
-      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=79dfeea3-fbe9-4033-b9c5-2b2a8178db83",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
-      "sourceUpdatedAt": "2026-11-30",
-      "evidenceUrls": [
-        "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=79dfeea3-fbe9-4033-b9c5-2b2a8178db83",
-        "https://www.ucf.or.kr:478/culturearts/pe_detail.html?pfmIng=1&p_idx=1720&s_idx=&p_kind=&b_id=ucf=",
-        "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/79dfeea3-fbe9-4033-b9c5-2b2a8178db83_49.jpg"
-      ],
-      "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/79dfeea3-fbe9-4033-b9c5-2b2a8178db83_49.jpg",
       "editorialVerifiedAt": null,
       "featured": false
     },
@@ -646,7 +518,7 @@
       "officialUrl": "https://www.jeonju.go.kr/planweb/board/view.9is?&contentUid=ff8080818990c349018b041a87453954&boardUid=ff8080818b5bc5cf018b6588a3d91e94&page=1&subPath=&type=&dataUid=9be517a8a23544f101a2585b8a6d16a3",
       "sourceName": "대한민국 구석구석 축제",
       "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=80186dc1-eea9-44b0-846a-341eb3397e47",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
       "sourceUpdatedAt": "2026-12-11",
       "evidenceUrls": [
         "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=80186dc1-eea9-44b0-846a-341eb3397e47",
@@ -654,6 +526,47 @@
         "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/80186dc1-eea9-44b0-846a-341eb3397e47_10.jpg"
       ],
       "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/80186dc1-eea9-44b0-846a-341eb3397e47_10.jpg",
+      "editorialVerifiedAt": null,
+      "featured": false
+    },
+    {
+      "id": "0d50a35c-916b-4764-87cc-7a6545bfec14",
+      "title": "서천 마량진항 해넘이 해돋이 행사",
+      "area": "충청남도 서천군",
+      "location": {
+        "latitude": 36.1297476590109,
+        "longitude": 126.503686395821
+      },
+      "distanceKm": 165,
+      "dateLabel": "12.31–1.1",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-01",
+      "price": "무료",
+      "priceDetail": "무료",
+      "themes": [
+        "family",
+        "nature",
+        "culture"
+      ],
+      "fit": "아이와 함께·가족 나들이",
+      "summary": "서천 마량진항 해넘이 해돋이 행사는 충청남도 서천군 서면 마량진항 일원에서 매년 12월 31일부터 다음 해 1월 1일까지 개최되는 충남의 대표적인 겨울 축제이다. 마량진항은 독특한 해안 지형으로 인해 서해안에서도 일몰과 일출을 한곳에서 감상할 수 있는 관광명소이다. 한 해의 마지막 일몰과 새해 첫 일출을 중심으로 문화공연, 새해맞이 행사, 소원 기원 등 다양한 관광객 참여 프로그램이 진행되는 축제이다. 매년 전국 각지에서 관광객이 방문하는 서천군의 대표적인 연말연시 행사로, 지역의 해양관광자원과 자연경관을 알리고 겨울철 관광객 유치를 통한 지역경제 활성화를 도모하는 축제이다.",
+      "program": "1. 메인프로그램 - 새해맞이 불꽃놀이, 일출 맞이 행사, 지역 가수 공연 등 2. 부대프로그램 - 소원등·소원패달기, 떡국 나눔 행사, 신년 운세 이벤트, 포토존 조성 등",
+      "visitTip": "날씨나 현장 상황에 따라 일정이 바뀔 수 있어 출발 전 공식 공지를 확인해 주세요.",
+      "venue": "충청남도 서천군 서면 서인로 58",
+      "hours": "운영 시간은 공식 공지 확인",
+      "accent": "#6C63FF",
+      "tint": "#EEEAFE",
+      "emoji": "🎪",
+      "officialUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=0d50a35c-916b-4764-87cc-7a6545bfec14",
+      "sourceName": "대한민국 구석구석 축제",
+      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=0d50a35c-916b-4764-87cc-7a6545bfec14",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
+      "sourceUpdatedAt": "2026-12-03",
+      "evidenceUrls": [
+        "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=0d50a35c-916b-4764-87cc-7a6545bfec14",
+        "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/0d50a35c-916b-4764-87cc-7a6545bfec14_28.jpg"
+      ],
+      "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/0d50a35c-916b-4764-87cc-7a6545bfec14_28.jpg",
       "editorialVerifiedAt": null,
       "featured": false
     },
@@ -687,7 +600,7 @@
       "officialUrl": "https://seoullightgwanghwamun.com/",
       "sourceName": "대한민국 구석구석 축제",
       "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=d92518e2-7953-4d7c-9123-912b5fb87510",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
       "sourceUpdatedAt": "2026-12-07",
       "evidenceUrls": [
         "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=d92518e2-7953-4d7c-9123-912b5fb87510",
@@ -729,7 +642,7 @@
       "officialUrl": "https://litt.ly/gwangbok_treefestival",
       "sourceName": "대한민국 구석구석 축제",
       "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=cd3921dc-baf4-4033-a3f3-acc739585872",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
       "sourceUpdatedAt": "2026-12-01",
       "evidenceUrls": [
         "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=cd3921dc-baf4-4033-a3f3-acc739585872",
@@ -770,7 +683,7 @@
       "officialUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=bcd79254-697d-47f5-a408-e022f0e9f7fd",
       "sourceName": "대한민국 구석구석 축제",
       "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=bcd79254-697d-47f5-a408-e022f0e9f7fd",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
       "sourceUpdatedAt": "2026-11-12",
       "evidenceUrls": [
         "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=bcd79254-697d-47f5-a408-e022f0e9f7fd",
@@ -781,43 +694,88 @@
       "featured": false
     },
     {
-      "id": "c34e66ec-0b3d-48be-96eb-c0ffbb6436ec",
-      "title": "영동곶감축제",
-      "area": "충청북도 영동군",
+      "id": "79dfeea3-fbe9-4033-b9c5-2b2a8178db83",
+      "title": "간절곶 해맞이",
+      "area": "울산광역시 울주군",
       "location": {
-        "latitude": 36.173792153286,
-        "longitude": 127.775469392166
+        "latitude": 35.359132,
+        "longitude": 129.36189
       },
-      "distanceKm": 170,
-      "dateLabel": "1.22–1.24",
-      "startDate": "2027-01-22",
+      "distanceKm": 325,
+      "dateLabel": "12.31–1.1",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-01",
+      "price": "무료",
+      "priceDetail": "무료",
+      "themes": [
+        "family",
+        "night",
+        "nature"
+      ],
+      "fit": "아이와 함께·가족 나들이",
+      "summary": "한반도에서 새해 첫 해를 가장 빠르게 맞이하는 일출 명소, 울산 울주군 간절곶에서 열리는 해맞이 행사이다. 간절곶은 한반도에서 해가 일찍 떠오르는 대표적인 해맞이 명소로, 탁 트인 동해 바다와 아름다운 해안 풍경이 어우러진 관광명소이다. 거대한 소망우체통과 간절곶 등대, 이국적인 풍차 등 다양한 볼거리가 있어 사계절 내내 관광객들의 발길이 이어지는 곳이다. 2027년 새해 첫날, 간절곶에서는 희망찬 새해의 시작을 알리는 다채로운 해맞이 프로그램과 함께 밤하늘을 화려하게 수놓는 대규모 드론쇼 등 특별한 볼거리가 펼쳐질 예정이다. 동해 수평선 너머로 떠오르는 붉은 태양을 바라보며 새해 소망을 기원하고, 가족과 연인, 소중한 사람들과 함께 새해의 희망과 설렘을 나누는 특별한 시간이다. 새로운 시작과 희망을 만나는 곳, 대한민국 대표 해맞이 명소 간절곶에서 맞이하는 2027년 새해의 첫 순간이다.",
+      "program": "1. 메인프로그램 - 간절곶, 한반도의 첫아침을 열다(드론쇼, 불꽃쇼) - 해맞이 퍼포먼스 - 송년콘서트 2. 부대프로그램 - 새해 떡국 나눔, 체험부스, 울주홍보관 등 3. 편의프로그램 - 방한텐트 운영",
+      "visitTip": "야간 운영 시간과 마지막 입장 시간을 공식 공지에서 확인해 주세요.",
+      "venue": "울산광역시 울주군 서생면 대송리 간절곶",
+      "hours": "운영 시간은 공식 공지 확인",
+      "accent": "#6C63FF",
+      "tint": "#EEEAFE",
+      "emoji": "🎪",
+      "officialUrl": "https://www.ucf.or.kr:478/culturearts/pe_detail.html?pfmIng=1&p_idx=1720&s_idx=&p_kind=&b_id=ucf=",
+      "sourceName": "대한민국 구석구석 축제",
+      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=79dfeea3-fbe9-4033-b9c5-2b2a8178db83",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
+      "sourceUpdatedAt": "2026-11-30",
+      "evidenceUrls": [
+        "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=79dfeea3-fbe9-4033-b9c5-2b2a8178db83",
+        "https://www.ucf.or.kr:478/culturearts/pe_detail.html?pfmIng=1&p_idx=1720&s_idx=&p_kind=&b_id=ucf=",
+        "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/79dfeea3-fbe9-4033-b9c5-2b2a8178db83_49.jpg"
+      ],
+      "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/79dfeea3-fbe9-4033-b9c5-2b2a8178db83_49.jpg",
+      "editorialVerifiedAt": null,
+      "featured": false
+    },
+    {
+      "id": "15ebe04e-d5b7-4b9f-8072-ff5b14d4cc61",
+      "title": "겨울공주 군밤축제",
+      "area": "충청남도 공주시",
+      "location": {
+        "latitude": 36.47024551977537,
+        "longitude": 127.12753885566673
+      },
+      "distanceKm": 123,
+      "dateLabel": "1.20–1.24",
+      "startDate": "2027-01-20",
       "endDate": "2027-01-24",
       "price": "무료",
       "priceDetail": "무료",
       "themes": [
         "family",
         "food",
+        "night",
+        "nature",
         "culture"
       ],
       "fit": "아이와 함께·가족 나들이",
-      "summary": "2027 영동곶감축제는 2027년 1월 22일부터 24일까지 3일간 영동천 하상주차장 일원에서 개최되며, 영동곶감의 우수성을 널리 알리고 지역 농·특산물의 판매 촉진과 지역경제 활성화를 도모하는 겨울 대표 축제이다. 올해는 '품절 없는 축제, 감으로 노는 축제, 기억으로 머무르는 축제, 더 많이 소비하는 축제'를 핵심 방향으로 추진한다. 곶감 및 농·특산물 판매를 비롯해 감빛 놀이터, 곶감 디저트 만들기, 빙어잡기, 겨울 간식 굽기 등 가족 중심의 체험 프로그램과 개막 축하공연, 지역 상생 콘서트, 어린이 공연 등 다채로운 문화행사를 운영한다. 또한 곶감 캐릭터와 테마공간을 활용한 축제 브랜딩을 강화하고, 판매물량 확보 및 예약주문 체계 구축, 영동사랑상품권과 지역 상생 프로그램 연계를 통해 방문객 만족도와 지역 소비를 높여 더 오래 머물고, 더 많이 체험하며, 다시 찾고 싶은 전국 명품 겨울축제로 발전시키고자 한다.",
-      "program": "1. 메인프로그램 - 곶감 및 농특산물 판매장 운영, 개막식 및 지역 상생 콘서트, 유튜버 ''슈뻘맨'' 공연, 폐막식 2. 부대프로그램 - 구이존 운영, 감및 놀이터, 디저트카페 및 쉼터, 대형 눈썰매장 3. 소비자 참여 프로그램 - 곶감 노래방, 참여형 레크레이션, 감빛 패스 스템프 투어 4. 기타 내용 - 영동군 명소 사진 전시, 농기계 전시, 푸드트럭 입점 등",
-      "visitTip": "날씨나 현장 상황에 따라 일정이 바뀔 수 있어 출발 전 공식 공지를 확인해 주세요.",
-      "venue": "충청북도 영동군 영동읍 영동천2길 1 영동천 하상주차장 일원",
+      "summary": "공주시의 대표 특산품인 공주알밤을 활용한 중부권 대표 겨울축제 ‘겨울공주 군밤축제’가 ‘불타는 밤, 달콤한 공주’를 주제로 2027년 1월 20일(수)부터 24일(일)까지 5일간 금강신관공원 및 미르섬에서 개최된다. 대표 프로그램으로는 지름 2m의 대형 화로에서 알밤뜰망을 이용해 품질 좋은 공주알밤을 직접 구워 먹는 ‘대형화로체험’, 공주에서 생산된 지역 농·축산물을 그릴에 구워 맛볼 수 있는 ‘공주 군밤 그릴존’, 눈썰매와 회전썰매 등 다양한 눈놀이를 즐길 수 있는 ‘겨울공주 눈꽃왕국’ 등 다채로운 볼거리와 즐길 거리가 마련되어 있다.",
+      "program": "1. 체험 프로그램 - 대형화로체험, 공주군밤 그릴존, 겨울공주눈꽃왕국, 알밤과 놀아밤 !, 추억의 오락실 등 2. 이벤트 프로그램 - 군밤장수를 찾아라 !, 불타는 군밤타임, 인생세컷 ? 군밤세컷 ! 3. 공연 프로그램 - 주무대 공연, 지역예술인 공연 4. 판매 및 홍보 프로그램 - 공주 알밤·가공식품·한우, 먹거리 장터, 푸드트럭, 농·특산품, 공주시굿즈홍보관",
+      "visitTip": "야간 운영 시간과 마지막 입장 시간을 공식 공지에서 확인해 주세요.",
+      "venue": "충청남도 공주시 금벽로 368 (신관동) 공주금강신관공원 및 미르섬",
       "hours": "운영 시간은 공식 공지 확인",
       "accent": "#6C63FF",
       "tint": "#EEEAFE",
       "emoji": "🎪",
-      "officialUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=c34e66ec-0b3d-48be-96eb-c0ffbb6436ec",
+      "officialUrl": "https://www.gongjugunbam.com/",
       "sourceName": "대한민국 구석구석 축제",
-      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=c34e66ec-0b3d-48be-96eb-c0ffbb6436ec",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
-      "sourceUpdatedAt": "2026-12-04",
+      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=15ebe04e-d5b7-4b9f-8072-ff5b14d4cc61",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
+      "sourceUpdatedAt": "2026-11-30",
       "evidenceUrls": [
-        "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=c34e66ec-0b3d-48be-96eb-c0ffbb6436ec",
-        "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/c34e66ec-0b3d-48be-96eb-c0ffbb6436ec_81.JPG"
+        "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=15ebe04e-d5b7-4b9f-8072-ff5b14d4cc61",
+        "https://www.gongjugunbam.com/",
+        "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/15ebe04e-d5b7-4b9f-8072-ff5b14d4cc61_27.jpg"
       ],
-      "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/c34e66ec-0b3d-48be-96eb-c0ffbb6436ec_81.JPG",
+      "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/15ebe04e-d5b7-4b9f-8072-ff5b14d4cc61_27.jpg",
       "editorialVerifiedAt": null,
       "featured": false
     },
@@ -852,7 +810,7 @@
       "officialUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=8e3215e7-02ad-488a-997d-979b2b8b682f",
       "sourceName": "대한민국 구석구석 축제",
       "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=8e3215e7-02ad-488a-997d-979b2b8b682f",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
       "sourceUpdatedAt": "2026-11-12",
       "evidenceUrls": [
         "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=8e3215e7-02ad-488a-997d-979b2b8b682f",
@@ -891,7 +849,7 @@
       "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=373",
       "sourceName": "서울시 펀서울",
       "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=373",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
       "sourceUpdatedAt": null,
       "evidenceUrls": [
         "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=373"
@@ -901,8 +859,8 @@
       "visitFacts": [
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=373",
-          "checkedAt": "2026-12-13",
-          "validThrough": "2026-12-19",
+          "checkedAt": "2026-12-14",
+          "validThrough": "2026-12-20",
           "eventStartDate": "2026-12-11",
           "eventEndDate": "2027-01-31",
           "kind": "hours",
@@ -910,8 +868,8 @@
         },
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=373",
-          "checkedAt": "2026-12-13",
-          "validThrough": "2026-12-19",
+          "checkedAt": "2026-12-14",
+          "validThrough": "2026-12-20",
           "eventStartDate": "2026-12-11",
           "eventEndDate": "2027-01-31",
           "kind": "audience",
@@ -921,45 +879,43 @@
       "featured": false
     },
     {
-      "id": "513a8a6a-bb81-4f07-ac87-b58b40d14db9",
-      "title": "정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제",
-      "area": "강원특별자치도 강릉시",
+      "id": "c34e66ec-0b3d-48be-96eb-c0ffbb6436ec",
+      "title": "영동곶감축제",
+      "area": "충청북도 영동군",
       "location": {
-        "latitude": 37.80522394561775,
-        "longitude": 128.90674574912785
+        "latitude": 36.173792153286,
+        "longitude": 127.775469392166
       },
-      "distanceKm": 172,
-      "dateLabel": "12.31–1.1",
-      "startDate": "2026-12-31",
-      "endDate": "2027-01-01",
+      "distanceKm": 170,
+      "dateLabel": "1.22–1.24",
+      "startDate": "2027-01-22",
+      "endDate": "2027-01-24",
       "price": "무료",
       "priceDetail": "무료",
       "themes": [
         "family",
-        "night",
-        "nature",
+        "food",
         "culture"
       ],
       "fit": "아이와 함께·가족 나들이",
-      "summary": "2027년 정미년, 강릉의 겨울 바다가 화려하고 특별한 축제의 무대로 변신한다. 주문진·경포·정동진에서 펼쳐지는 해맞이 행사는 신나는 공연부터 화려한 불꽃놀이, 새해 소원을 담는 체험까지 즐길 거리가 많이 준비되어있다. 올해 새롭게 선보이는 메인 이벤트 ‘주문진 도깨비 불꽃 축제’는 칠흑 같은 밤바다에 드론과 조명으로 신비로운 도깨비불이 나타나고, 자정 카운트다운이 끝나면 주문진도깨비 방파제에서 약 20분간 대형 불꽃이 밤하늘을 수놓는 이벤트이다. 경포해변에서는 귀여운 양을 테마로 한 조명 포토존과 소원나무가 기다리고, 정동진에서는 모래시계 회전식과 함께 낭만적인 새해맞이가 펼쳐진다.",
-      "program": "1. 메인프로그램 - 특설무대 공연 및 모래시계회전식(정동진) 2. 부대프로그램 - 양의 해 테마 체험 프로그램, 소원쓰기 3. 주요 이벤트 - 주문진 도깨비 불꽃 축제(주문진 도깨비 방파제) [주차 안내] 1. 주문진 : 주문진해안주차타워(주문진읍 해안로 1740), 주문진항관광지공영주차장(교향리 1089-74), 강릉정보공업고등학교(주문진읍 학교길 26) 2. 경포 : 경포공영주차장(경포로475번길 5), 경포호수광장주차장(강문동 263) 3. 정동진 : 정동초등학교 운동장(강동면 헌화로 1055, 31일 18시 이후 이용 가능 임시주차장), 정동진해변주차장(정동진리 259), 강동무료주차장(강동면 헌화로 1071-22)",
-      "visitTip": "야간 운영 시간과 마지막 입장 시간을 공식 공지에서 확인해 주세요.",
-      "venue": "강원특별자치도 강릉시 경포로 515 (안현동) 주문진 도깨비 방파제, 경포해변, 정동진 모래시계공원",
+      "summary": "2027 영동곶감축제는 2027년 1월 22일부터 24일까지 3일간 영동천 하상주차장 일원에서 개최되며, 영동곶감의 우수성을 널리 알리고 지역 농·특산물의 판매 촉진과 지역경제 활성화를 도모하는 겨울 대표 축제이다. 올해는 '품절 없는 축제, 감으로 노는 축제, 기억으로 머무르는 축제, 더 많이 소비하는 축제'를 핵심 방향으로 추진한다. 곶감 및 농·특산물 판매를 비롯해 감빛 놀이터, 곶감 디저트 만들기, 빙어잡기, 겨울 간식 굽기 등 가족 중심의 체험 프로그램과 개막 축하공연, 지역 상생 콘서트, 어린이 공연 등 다채로운 문화행사를 운영한다. 또한 곶감 캐릭터와 테마공간을 활용한 축제 브랜딩을 강화하고, 판매물량 확보 및 예약주문 체계 구축, 영동사랑상품권과 지역 상생 프로그램 연계를 통해 방문객 만족도와 지역 소비를 높여 더 오래 머물고, 더 많이 체험하며, 다시 찾고 싶은 전국 명품 겨울축제로 발전시키고자 한다.",
+      "program": "1. 메인프로그램 - 곶감 및 농특산물 판매장 운영, 개막식 및 지역 상생 콘서트, 유튜버 ''슈뻘맨'' 공연, 폐막식 2. 부대프로그램 - 구이존 운영, 감및 놀이터, 디저트카페 및 쉼터, 대형 눈썰매장 3. 소비자 참여 프로그램 - 곶감 노래방, 참여형 레크레이션, 감빛 패스 스템프 투어 4. 기타 내용 - 영동군 명소 사진 전시, 농기계 전시, 푸드트럭 입점 등",
+      "visitTip": "날씨나 현장 상황에 따라 일정이 바뀔 수 있어 출발 전 공식 공지를 확인해 주세요.",
+      "venue": "충청북도 영동군 영동읍 영동천2길 1 영동천 하상주차장 일원",
       "hours": "운영 시간은 공식 공지 확인",
       "accent": "#6C63FF",
       "tint": "#EEEAFE",
       "emoji": "🎪",
-      "officialUrl": "https://visitgangneung.net/pub/gnfestival/5263.do",
+      "officialUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=c34e66ec-0b3d-48be-96eb-c0ffbb6436ec",
       "sourceName": "대한민국 구석구석 축제",
-      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=513a8a6a-bb81-4f07-ac87-b58b40d14db9",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
-      "sourceUpdatedAt": "2026-12-10",
+      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=c34e66ec-0b3d-48be-96eb-c0ffbb6436ec",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
+      "sourceUpdatedAt": "2026-12-04",
       "evidenceUrls": [
-        "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=513a8a6a-bb81-4f07-ac87-b58b40d14db9",
-        "https://visitgangneung.net/pub/gnfestival/5263.do",
-        "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/513a8a6a-bb81-4f07-ac87-b58b40d14db9_16.jpg"
+        "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=c34e66ec-0b3d-48be-96eb-c0ffbb6436ec",
+        "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/c34e66ec-0b3d-48be-96eb-c0ffbb6436ec_81.JPG"
       ],
-      "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/513a8a6a-bb81-4f07-ac87-b58b40d14db9_16.jpg",
+      "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/c34e66ec-0b3d-48be-96eb-c0ffbb6436ec_81.JPG",
       "editorialVerifiedAt": null,
       "featured": false
     },
@@ -992,7 +948,7 @@
       "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=998",
       "sourceName": "서울시 펀서울",
       "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=998",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
       "sourceUpdatedAt": null,
       "evidenceUrls": [
         "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=998"
@@ -1002,14 +958,56 @@
       "visitFacts": [
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=998",
-          "checkedAt": "2026-12-13",
-          "validThrough": "2026-12-19",
+          "checkedAt": "2026-12-14",
+          "validThrough": "2026-12-20",
           "eventStartDate": "2026-12-11",
           "eventEndDate": "2027-01-10",
           "kind": "hours",
           "text": "매주 금토일 16:00~21:00"
         }
       ],
+      "featured": false
+    },
+    {
+      "id": "2e5f5bc5-e355-4c8a-95c1-9bf95e72d43e",
+      "title": "상주곶감축제",
+      "area": "경상북도 상주시",
+      "location": {
+        "latitude": 36.4214275526734,
+        "longitude": 128.179430603195
+      },
+      "distanceKm": 166,
+      "dateLabel": "1.22–1.24",
+      "startDate": "2027-01-22",
+      "endDate": "2027-01-24",
+      "price": "무료",
+      "priceDetail": "무료",
+      "themes": [
+        "family",
+        "food",
+        "culture"
+      ],
+      "fit": "아이와 함께·가족 나들이",
+      "summary": "달콤한 곶감과 따뜻한 겨울 추억이 함께하는 ‘2027 상주곶감축제’가 2027년 1월 22일부터 24일까지 3일간 태평성대 경상감영공원에서 개최된다. 전국 최대 곶감 생산지인 상주는 오랜 역사와 전통을 간직한 곶감의 본고장으로, 국가중요농업유산으로 지정된 전통 곶감농업의 가치를 계승하고 있다. 이번 축제에서는 우수한 품질과 깊은 풍미를 자랑하는 명품 상주곶감을 직접 맛보고 합리적인 가격에 구매할 수 있으며, 곶감을 활용한 다양한 먹거리와 이색 디저트도 만나볼 수 있다. 특히 얼음썰매, 연날리기, 곶감따기 체험, 어린이 극장 등 겨울철 가족 단위 방문객을 위한 다채로운 체험 프로그램과 문화예술 공연, 겨울 먹거리 등을 마련하여 남녀노소 누구나 즐길 수 있는 풍성한 축제를 선보일 예정이다. 특산물 축제를 넘어 상주를 대표하는 겨울축제로 도약하는 2027 상주곶감축제에서 가족, 친구, 연인과 함께 상주곶감의 달콤한 매력을 느끼고 잊지 못할 겨울 추억을 간직할 수 있다.",
+      "program": "1. 메인프로그램 - 개막식, 축하공연, 임금님 진상재현 행사(퍼레이드) 2. 부대프로그램 - 특별곶감판매장 운영 등 전시․판매 행사, 상주곶감 특별경매, 라이브커머스 등 운영 3. 소비자 참여 프로그램 - 얼음썰매장, 어린이극장, '상상'놀이터, '주도'놀이터 4. 기타 내용 - 기타 체험․참여프로그램 등",
+      "visitTip": "날씨나 현장 상황에 따라 일정이 바뀔 수 있어 출발 전 공식 공지를 확인해 주세요.",
+      "venue": "경상북도 상주시 삼백로 323 (복룡동) 태평성대 경상감영공원",
+      "hours": "운영 시간은 공식 공지 확인",
+      "accent": "#6C63FF",
+      "tint": "#EEEAFE",
+      "emoji": "🎪",
+      "officialUrl": "https://www.sangju.go.kr/gotgamfestival/",
+      "sourceName": "대한민국 구석구석 축제",
+      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=2e5f5bc5-e355-4c8a-95c1-9bf95e72d43e",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
+      "sourceUpdatedAt": "2026-12-02",
+      "evidenceUrls": [
+        "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=2e5f5bc5-e355-4c8a-95c1-9bf95e72d43e",
+        "https://www.sangju.go.kr/gotgamfestival/",
+        "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/2e5f5bc5-e355-4c8a-95c1-9bf95e72d43e_14.jpg"
+      ],
+      "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/2e5f5bc5-e355-4c8a-95c1-9bf95e72d43e_14.jpg",
+      "editorialVerifiedAt": null,
       "featured": false
     },
     {
@@ -1042,7 +1040,7 @@
       "officialUrl": "https://seoullightgwanghwamun.com/",
       "sourceName": "대한민국 구석구석 축제",
       "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=d92518e2-7953-4d7c-9123-912b5fb87510",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
       "sourceUpdatedAt": "2026-12-07",
       "evidenceUrls": [
         "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=d92518e2-7953-4d7c-9123-912b5fb87510",
@@ -1050,49 +1048,6 @@
         "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/d92518e2-7953-4d7c-9123-912b5fb87510_22.png"
       ],
       "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/d92518e2-7953-4d7c-9123-912b5fb87510_22.png",
-      "editorialVerifiedAt": null,
-      "featured": false
-    },
-    {
-      "id": "e79ad504-4e44-46d4-950c-cff9292665c1",
-      "title": "평창송어축제",
-      "area": "강원특별자치도 평창군",
-      "location": {
-        "latitude": 37.6331795130163,
-        "longitude": 128.556991232543
-      },
-      "distanceKm": 139,
-      "dateLabel": "1.1–1.31",
-      "startDate": "2027-01-01",
-      "endDate": "2027-01-31",
-      "price": "유료",
-      "priceDetail": "유료",
-      "themes": [
-        "family",
-        "food",
-        "nature",
-        "culture"
-      ],
-      "fit": "아이와 함께·가족 나들이",
-      "summary": "*하기 축제 먹거리 내용은 2026년 축제 내용으로, 2027년도 축제 먹거리 내용은 업데이트 중에 있습니다* 한강 최상류 지역인 평창군 진부면은 겨울이 가장 먼저 찾아오는 곳이자 한강의 최상류인 오대천이 흐르는 곳이다. 1급수가 흐르는 오대천과 해발 1,000M 이상의 고봉들이 즐비한 자연환경을 갖춘 청정 지역이다. 대한민국 대표 겨울 축제인 평창송어축제는 얼음이 가장 먼저 어는 자연환경과 '대한민국 최초 송어 양식지, 평창'이라는 역사를 결합해 태어나 20여 년 동안 국민의 사랑을 받아왔다. 송어 얼음낚시와 송어 맨손 잡기 등 송어 잡기와 스노우래프팅, 눈썰매, 아르고, 얼음 카트 등의 겨울 레포츠를 즐길 수 있다. 특히 직접 잡은 송어로 즐기는 싱싱한 송어회와 송어구이를 경험할 수 있고 다양한 강원도 산간 향토 음식도 맛볼 수 있는 데다 오대산과 대관령 고원지대의 겨울 풍경 여행까지 겸할 수 있어 인기가 높다. 매년 20만 명 이상이 찾는 겨울이면 평창송어축제를 찾는다. 인근의 스키장과 오대산 전나무 숲과 대관령의 눈꽃 구경을 겸해 찾는다면 일생을 잊지 못할 추억을 남길 수 있다.",
-      "program": "1. 송어잡기 - 송어 얼음낚시, 송어 텐트낚시, 맨손잡기, 실내낚시 2. 겨울레포츠 - 눈썰매, 회전눈썰매, 스노우래프팅, 얼음카트, 범퍼카, 얼음자전거, 전통썰매 3. 부대프로그램 - 통기타 공연 4. 소비자 참여 프로그램 - 송어낚시대회(매주 토, 일요일), 보이는라디오 5. 기타 내용 - 다양한 공연, 황금송어잡기 [이용요금] 송어 얼음낚시 : 25,000원 송어 얼음낚시+ 놀이시설 종합(원) : 43,000원 송어 텐트낚시 : 43,000원 (예약만 가능) 송어 텐트낚시+ 놀이시설 종합(원) : 49,000원(예약만 가능) 송어 맨손잡기 : 20,000원 송어 실내낚시 : 20,000원 놀이시설 종합 : 28,000원 (눈썰매, 스노우래프팅, 아르고, 얼음자전거, 범퍼카, 얼음카트 각 8000원)",
-      "visitTip": "예약이 필요한 프로그램이 있을 수 있어 공식 공지를 먼저 확인해 주세요.",
-      "venue": "강원특별자치도 평창군 진부면 경강로 3562 진부면 오대천 평창송어축제장",
-      "hours": "운영 시간은 공식 공지 확인",
-      "accent": "#6C63FF",
-      "tint": "#EEEAFE",
-      "emoji": "🎪",
-      "officialUrl": "https://festival700.or.kr/",
-      "sourceName": "대한민국 구석구석 축제",
-      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=e79ad504-4e44-46d4-950c-cff9292665c1",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
-      "sourceUpdatedAt": "2026-12-09",
-      "evidenceUrls": [
-        "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=e79ad504-4e44-46d4-950c-cff9292665c1",
-        "https://festival700.or.kr/",
-        "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/e79ad504-4e44-46d4-950c-cff9292665c1_147.JPG"
-      ],
-      "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/e79ad504-4e44-46d4-950c-cff9292665c1_147.JPG",
       "editorialVerifiedAt": null,
       "featured": false
     },
@@ -1125,7 +1080,7 @@
       "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=989",
       "sourceName": "서울시 펀서울",
       "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=989",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
       "sourceUpdatedAt": null,
       "evidenceUrls": [
         "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=989"
@@ -1135,8 +1090,8 @@
       "visitFacts": [
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=989",
-          "checkedAt": "2026-12-13",
-          "validThrough": "2026-12-19",
+          "checkedAt": "2026-12-14",
+          "validThrough": "2026-12-20",
           "eventStartDate": "2026-12-11",
           "eventEndDate": "2026-12-20",
           "kind": "hours",
@@ -1144,8 +1099,8 @@
         },
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=989",
-          "checkedAt": "2026-12-13",
-          "validThrough": "2026-12-19",
+          "checkedAt": "2026-12-14",
+          "validThrough": "2026-12-20",
           "eventStartDate": "2026-12-11",
           "eventEndDate": "2026-12-20",
           "kind": "audience",
@@ -1186,7 +1141,7 @@
       "officialUrl": "https://www.dongnae.go.kr/index.dongnae?menuCd=DOM_000000403007000000",
       "sourceName": "대한민국 구석구석 축제",
       "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=dc91678e-3dff-402a-986a-7fd5fbfb0743",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
       "sourceUpdatedAt": "2026-12-04",
       "evidenceUrls": [
         "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=dc91678e-3dff-402a-986a-7fd5fbfb0743",
@@ -1198,47 +1153,46 @@
       "featured": false
     },
     {
-      "id": "02a1c2ab-bce7-404a-9c8f-4eb4ac69acb3",
-      "title": "얼음나라화천 산천어축제",
-      "area": "강원특별자치도 화천군",
+      "id": "513a8a6a-bb81-4f07-ac87-b58b40d14db9",
+      "title": "정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제",
+      "area": "강원특별자치도 강릉시",
       "location": {
-        "latitude": 38.1087286117118,
-        "longitude": 127.711593927316
+        "latitude": 37.80522394561775,
+        "longitude": 128.90674574912785
       },
-      "distanceKm": 88,
-      "dateLabel": "1.9–1.31",
-      "startDate": "2027-01-09",
-      "endDate": "2027-01-31",
-      "price": "유료",
-      "priceDetail": "유료 (자세한 사항은 홈페이지 참조)",
+      "distanceKm": 172,
+      "dateLabel": "12.31–1.1",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-01",
+      "price": "무료",
+      "priceDetail": "무료",
       "themes": [
         "family",
-        "food",
         "night",
         "nature",
         "culture"
       ],
       "fit": "아이와 함께·가족 나들이",
-      "summary": "*하기 축제 먹거리 내용은 2026년 축제 내용으로, 2027년도 축제 먹거리 내용은 업데이트 중에 있습니다* 강원특별자치도 화천에서 열리는 얼음나라화천 산천어축제는 2011년 미국 CNN이 선정한 '겨울의 7대 불가사의' 중 하나로 꼽힌 이색 겨울축제다. 물 맑기로 유명한 화천천이 꽁꽁 얼어붙는 매년 1월에 축제가 열리며 얼음낚시, 맨손잡기 등으로 계곡의 여왕이라고 불리는 산천어를 잡는 체험을 할 수 있다. 산천어 얼음낚시의 손맛은 물론 바로 회나 구이로 맛있게 먹을 수 있고 낚시 외에도 얼음썰매, 눈썰매, 봅슬레이 등의 다양한 겨울놀이가 펼쳐져 매년 100만명 이상이 방문하고 있다. 2027년 1월 9일부터 31일까지 열리는 이번 2027 얼음나라화천 산천어축제에서는 산천어 코타, 핀란드 사우나 등 북유럽 감성의 체험 콘텐츠도 새롭게 선보인다. 축제에 앞서 2026년 12월 26일에는 선등거리 점등식과 함께 세계 최대 실내얼음조각광장이 문을 열어 축제 분위기를 미리 느낄 수 있다.",
-      "program": "1. 산천어 체험 - 얼음낚시(현장/예약), 맨손잡기, 루어낚시 2. 눈/얼음 체험 - 얼곰이성, 세계얼음썰매, 눈썰매, 피겨 스케이트, 얼음축구, 얼음볼링, 아이스 파크골프, 아이스 RC카, 아이스 봅슬레이, 스노우 펀파크, 산천어 코타, 겨울문화촌, 핀란드 사우나, 하늘가르기, 산천어 레일바이크 3. 문화/이벤트 - 축제 여는 마당, 밤낚시 최대어 이벤트, 산타의 휴가, 얼곰이의 산책, 얼음나라 방송국, 천사의 날, 호국이의 날, 조경철 천문대 홍보관, 에티오피아 카페, 산천어 품바 공연, 산천어축제 역사거리, 화천 영수증 이벤트, 산천어 모바일 미니게임, 글로벌 테마 포토존, 닫는 마당(폐막식) 4. 편의/안전 - 종합안내센터, 낚시 가이드, 몸녹임/유아쉼터, 이동 도우미, 축제장 내부 셔틀, 의료 센터, 재난구조대, 화천소방서 등 5. 먹거리/살거리 - 산천어식당, 산천어 회센터/구이터, 향토주전부리장, 농특산물 판매점, 기념품 판매점, 축제 공식 먹거리존, 화천 8대 농특산품 홍보관, 화천 축산 구이터, 산천어 굿즈뽑기 등 6. 연계 행사 및 관광지 - 선등거리 페스티벌, 세계 최대 실내 얼음조각광장, 화천 산천어 파크골프장, 산타우체국 한국 본점, 백암산 케이블카, 5개읍면 미니 선등거리 등(세계 최대 실내 얼음조각광장 2026. 12. 26. 개장)",
-      "visitTip": "예약이 필요한 프로그램이 있을 수 있어 공식 공지를 먼저 확인해 주세요.",
-      "venue": "강원특별자치도 화천군 화천읍 산천어길 79 메인 축제장 - 화천천",
+      "summary": "2027년 정미년, 강릉의 겨울 바다가 화려하고 특별한 축제의 무대로 변신한다. 주문진·경포·정동진에서 펼쳐지는 해맞이 행사는 신나는 공연부터 화려한 불꽃놀이, 새해 소원을 담는 체험까지 즐길 거리가 많이 준비되어있다. 올해 새롭게 선보이는 메인 이벤트 ‘주문진 도깨비 불꽃 축제’는 칠흑 같은 밤바다에 드론과 조명으로 신비로운 도깨비불이 나타나고, 자정 카운트다운이 끝나면 주문진도깨비 방파제에서 약 20분간 대형 불꽃이 밤하늘을 수놓는 이벤트이다. 경포해변에서는 귀여운 양을 테마로 한 조명 포토존과 소원나무가 기다리고, 정동진에서는 모래시계 회전식과 함께 낭만적인 새해맞이가 펼쳐진다.",
+      "program": "1. 메인프로그램 - 특설무대 공연 및 모래시계회전식(정동진) 2. 부대프로그램 - 양의 해 테마 체험 프로그램, 소원쓰기 3. 주요 이벤트 - 주문진 도깨비 불꽃 축제(주문진 도깨비 방파제) [주차 안내] 1. 주문진 : 주문진해안주차타워(주문진읍 해안로 1740), 주문진항관광지공영주차장(교향리 1089-74), 강릉정보공업고등학교(주문진읍 학교길 26) 2. 경포 : 경포공영주차장(경포로475번길 5), 경포호수광장주차장(강문동 263) 3. 정동진 : 정동초등학교 운동장(강동면 헌화로 1055, 31일 18시 이후 이용 가능 임시주차장), 정동진해변주차장(정동진리 259), 강동무료주차장(강동면 헌화로 1071-22)",
+      "visitTip": "야간 운영 시간과 마지막 입장 시간을 공식 공지에서 확인해 주세요.",
+      "venue": "강원특별자치도 강릉시 경포로 515 (안현동) 주문진 도깨비 방파제, 경포해변, 정동진 모래시계공원",
       "hours": "운영 시간은 공식 공지 확인",
       "accent": "#6C63FF",
       "tint": "#EEEAFE",
       "emoji": "🎪",
-      "officialUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=02a1c2ab-bce7-404a-9c8f-4eb4ac69acb3",
+      "officialUrl": "https://visitgangneung.net/pub/gnfestival/5263.do",
       "sourceName": "대한민국 구석구석 축제",
-      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=02a1c2ab-bce7-404a-9c8f-4eb4ac69acb3",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
-      "sourceUpdatedAt": "2026-12-04",
+      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=513a8a6a-bb81-4f07-ac87-b58b40d14db9",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
+      "sourceUpdatedAt": "2026-12-10",
       "evidenceUrls": [
-        "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=02a1c2ab-bce7-404a-9c8f-4eb4ac69acb3",
-        "https://www.narafestival.com/01_icenara/",
-        "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/02a1c2ab-bce7-404a-9c8f-4eb4ac69acb3_546.jpg"
+        "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=513a8a6a-bb81-4f07-ac87-b58b40d14db9",
+        "https://visitgangneung.net/pub/gnfestival/5263.do",
+        "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/513a8a6a-bb81-4f07-ac87-b58b40d14db9_16.jpg"
       ],
-      "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/02a1c2ab-bce7-404a-9c8f-4eb4ac69acb3_546.jpg",
-      "editorialVerifiedAt": "2026-12-04",
+      "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/513a8a6a-bb81-4f07-ac87-b58b40d14db9_16.jpg",
+      "editorialVerifiedAt": null,
       "featured": false
     },
     {
@@ -1270,7 +1224,7 @@
       "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=984",
       "sourceName": "서울시 펀서울",
       "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=984",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
       "sourceUpdatedAt": null,
       "evidenceUrls": [
         "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=984"
@@ -1280,8 +1234,8 @@
       "visitFacts": [
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=984",
-          "checkedAt": "2026-12-13",
-          "validThrough": "2026-12-19",
+          "checkedAt": "2026-12-14",
+          "validThrough": "2026-12-20",
           "eventStartDate": "2026-12-11",
           "eventEndDate": "2027-01-10",
           "kind": "hours",
@@ -1289,55 +1243,14 @@
         },
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=984",
-          "checkedAt": "2026-12-13",
-          "validThrough": "2026-12-19",
+          "checkedAt": "2026-12-14",
+          "validThrough": "2026-12-20",
           "eventStartDate": "2026-12-11",
           "eventEndDate": "2027-01-10",
           "kind": "audience",
           "text": "누구나"
         }
       ],
-      "featured": false
-    },
-    {
-      "id": "e545101d-5bed-4a95-85c2-9ad0b15a84a6",
-      "title": "철원 한탄강 얼음트레킹 축제",
-      "area": "강원특별자치도 철원군",
-      "location": {
-        "latitude": 38.2034447207908,
-        "longitude": 127.270036297712
-      },
-      "distanceKm": 75,
-      "dateLabel": "1.16–2.14",
-      "startDate": "2027-01-16",
-      "endDate": "2027-02-14",
-      "price": "유료",
-      "priceDetail": "10,000원 (철원사랑상품권 5,000원 환급) *물윗길트레킹 요금과 연계",
-      "themes": [
-        "food",
-        "culture"
-      ],
-      "fit": "먹거리 탐방·친구와 함께",
-      "summary": "*하기 축제 내용은 2026년 축제 내용으로, 2027년도 축제 내용은 업데이트 중에 있습니다* 철원 한탄강 얼음트레킹 축제는 철원 한탄강의 수려한 설경을 배경으로 개최되는 철원군 대표 겨울축제로 '대한민국 축제콘텐츠 대상' 명예의 전당에 등록되어 있으며 26-27 문화관광부 선정 우수축제로 지정되어 있다. 철원 한탄강 물윗길트레킹 코스와 연계되는 축제로 한탄강의 설경은 물론 주행사장인 승일교 하단에서 축제기간 내내 각종 공연과 겨울관련 체험을 할 수 있고 '똥바람알통구보대회'등 이벤트가 진행된다.",
-      "program": "1. 메인프로그램 : 한탄강 얼음트레킹 코스 운영, 승일교하단 주행사장 운영, 똥바람알통구보대회 등 2. 부대프로그램 : 눈썰매장, 먹거리장터, 농특산물판매부스, 구움터운영, 메인무대 공연, 평일 노래자랑 3. 소비자 참여 프로그램 : 똥바람알통구보대회",
-      "visitTip": "날씨나 현장 상황에 따라 일정이 바뀔 수 있어 출발 전 공식 공지를 확인해 주세요.",
-      "venue": "강원특별자치도 철원군 동송읍 장흥리 725 철원 한탄강 물윗길트레킹 코스 일원",
-      "hours": "운영 시간은 공식 공지 확인",
-      "accent": "#F16B40",
-      "tint": "#FFF0E8",
-      "emoji": "🥘",
-      "officialUrl": "https://gcwcf.or.kr/w1_c_6_1/5",
-      "sourceName": "대한민국 구석구석 축제",
-      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=e545101d-5bed-4a95-85c2-9ad0b15a84a6",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
-      "sourceUpdatedAt": "2026-11-02",
-      "evidenceUrls": [
-        "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=e545101d-5bed-4a95-85c2-9ad0b15a84a6",
-        "https://gcwcf.or.kr/w1_c_6_1/5",
-        "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/e545101d-5bed-4a95-85c2-9ad0b15a84a6_21.jpg"
-      ],
-      "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/e545101d-5bed-4a95-85c2-9ad0b15a84a6_21.jpg",
-      "editorialVerifiedAt": null,
       "featured": false
     },
     {
@@ -1372,7 +1285,7 @@
       "officialUrl": "https://soomyland.com/main/main.php",
       "sourceName": "대한민국 구석구석 축제",
       "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=ee90ecd1-8a54-4858-ac6d-b95e7f8d113a",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
       "sourceUpdatedAt": "2026-11-19",
       "evidenceUrls": [
         "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=ee90ecd1-8a54-4858-ac6d-b95e7f8d113a",
@@ -1412,7 +1325,7 @@
       "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=452",
       "sourceName": "서울시 펀서울",
       "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=452",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
       "sourceUpdatedAt": null,
       "evidenceUrls": [
         "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=452"
@@ -1422,8 +1335,8 @@
       "visitFacts": [
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=452",
-          "checkedAt": "2026-12-13",
-          "validThrough": "2026-12-19",
+          "checkedAt": "2026-12-14",
+          "validThrough": "2026-12-20",
           "eventStartDate": "2026-12-17",
           "eventEndDate": "2026-12-31",
           "kind": "hours",
@@ -1431,14 +1344,57 @@
         },
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=452",
-          "checkedAt": "2026-12-13",
-          "validThrough": "2026-12-19",
+          "checkedAt": "2026-12-14",
+          "validThrough": "2026-12-20",
           "eventStartDate": "2026-12-17",
           "eventEndDate": "2026-12-31",
           "kind": "audience",
           "text": "누구나"
         }
       ],
+      "featured": false
+    },
+    {
+      "id": "e79ad504-4e44-46d4-950c-cff9292665c1",
+      "title": "평창송어축제",
+      "area": "강원특별자치도 평창군",
+      "location": {
+        "latitude": 37.6331795130163,
+        "longitude": 128.556991232543
+      },
+      "distanceKm": 139,
+      "dateLabel": "1.1–1.31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-31",
+      "price": "유료",
+      "priceDetail": "유료",
+      "themes": [
+        "family",
+        "food",
+        "nature",
+        "culture"
+      ],
+      "fit": "아이와 함께·가족 나들이",
+      "summary": "*하기 축제 먹거리 내용은 2026년 축제 내용으로, 2027년도 축제 먹거리 내용은 업데이트 중에 있습니다* 한강 최상류 지역인 평창군 진부면은 겨울이 가장 먼저 찾아오는 곳이자 한강의 최상류인 오대천이 흐르는 곳이다. 1급수가 흐르는 오대천과 해발 1,000M 이상의 고봉들이 즐비한 자연환경을 갖춘 청정 지역이다. 대한민국 대표 겨울 축제인 평창송어축제는 얼음이 가장 먼저 어는 자연환경과 '대한민국 최초 송어 양식지, 평창'이라는 역사를 결합해 태어나 20여 년 동안 국민의 사랑을 받아왔다. 송어 얼음낚시와 송어 맨손 잡기 등 송어 잡기와 스노우래프팅, 눈썰매, 아르고, 얼음 카트 등의 겨울 레포츠를 즐길 수 있다. 특히 직접 잡은 송어로 즐기는 싱싱한 송어회와 송어구이를 경험할 수 있고 다양한 강원도 산간 향토 음식도 맛볼 수 있는 데다 오대산과 대관령 고원지대의 겨울 풍경 여행까지 겸할 수 있어 인기가 높다. 매년 20만 명 이상이 찾는 겨울이면 평창송어축제를 찾는다. 인근의 스키장과 오대산 전나무 숲과 대관령의 눈꽃 구경을 겸해 찾는다면 일생을 잊지 못할 추억을 남길 수 있다.",
+      "program": "1. 송어잡기 - 송어 얼음낚시, 송어 텐트낚시, 맨손잡기, 실내낚시 2. 겨울레포츠 - 눈썰매, 회전눈썰매, 스노우래프팅, 얼음카트, 범퍼카, 얼음자전거, 전통썰매 3. 부대프로그램 - 통기타 공연 4. 소비자 참여 프로그램 - 송어낚시대회(매주 토, 일요일), 보이는라디오 5. 기타 내용 - 다양한 공연, 황금송어잡기 [이용요금] 송어 얼음낚시 : 25,000원 송어 얼음낚시+ 놀이시설 종합(원) : 43,000원 송어 텐트낚시 : 43,000원 (예약만 가능) 송어 텐트낚시+ 놀이시설 종합(원) : 49,000원(예약만 가능) 송어 맨손잡기 : 20,000원 송어 실내낚시 : 20,000원 놀이시설 종합 : 28,000원 (눈썰매, 스노우래프팅, 아르고, 얼음자전거, 범퍼카, 얼음카트 각 8000원)",
+      "visitTip": "예약이 필요한 프로그램이 있을 수 있어 공식 공지를 먼저 확인해 주세요.",
+      "venue": "강원특별자치도 평창군 진부면 경강로 3562 진부면 오대천 평창송어축제장",
+      "hours": "운영 시간은 공식 공지 확인",
+      "accent": "#6C63FF",
+      "tint": "#EEEAFE",
+      "emoji": "🎪",
+      "officialUrl": "https://festival700.or.kr/",
+      "sourceName": "대한민국 구석구석 축제",
+      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=e79ad504-4e44-46d4-950c-cff9292665c1",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
+      "sourceUpdatedAt": "2026-12-09",
+      "evidenceUrls": [
+        "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=e79ad504-4e44-46d4-950c-cff9292665c1",
+        "https://festival700.or.kr/",
+        "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/e79ad504-4e44-46d4-950c-cff9292665c1_147.JPG"
+      ],
+      "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/e79ad504-4e44-46d4-950c-cff9292665c1_147.JPG",
+      "editorialVerifiedAt": null,
       "featured": false
     },
     {
@@ -1470,7 +1426,7 @@
       "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=994",
       "sourceName": "서울시 펀서울",
       "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=994",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
       "sourceUpdatedAt": null,
       "evidenceUrls": [
         "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=994"
@@ -1480,8 +1436,8 @@
       "visitFacts": [
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=994",
-          "checkedAt": "2026-12-13",
-          "validThrough": "2026-12-19",
+          "checkedAt": "2026-12-14",
+          "validThrough": "2026-12-20",
           "eventStartDate": "2026-12-18",
           "eventEndDate": "2026-12-27",
           "kind": "hours",
@@ -1489,14 +1445,58 @@
         },
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=994",
-          "checkedAt": "2026-12-13",
-          "validThrough": "2026-12-19",
+          "checkedAt": "2026-12-14",
+          "validThrough": "2026-12-20",
           "eventStartDate": "2026-12-18",
           "eventEndDate": "2026-12-27",
           "kind": "audience",
           "text": "누구나"
         }
       ],
+      "featured": false
+    },
+    {
+      "id": "02a1c2ab-bce7-404a-9c8f-4eb4ac69acb3",
+      "title": "얼음나라화천 산천어축제",
+      "area": "강원특별자치도 화천군",
+      "location": {
+        "latitude": 38.1087286117118,
+        "longitude": 127.711593927316
+      },
+      "distanceKm": 88,
+      "dateLabel": "1.9–1.31",
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-31",
+      "price": "유료",
+      "priceDetail": "유료 (자세한 사항은 홈페이지 참조)",
+      "themes": [
+        "family",
+        "food",
+        "night",
+        "nature",
+        "culture"
+      ],
+      "fit": "아이와 함께·가족 나들이",
+      "summary": "*하기 축제 먹거리 내용은 2026년 축제 내용으로, 2027년도 축제 먹거리 내용은 업데이트 중에 있습니다* 강원특별자치도 화천에서 열리는 얼음나라화천 산천어축제는 2011년 미국 CNN이 선정한 '겨울의 7대 불가사의' 중 하나로 꼽힌 이색 겨울축제다. 물 맑기로 유명한 화천천이 꽁꽁 얼어붙는 매년 1월에 축제가 열리며 얼음낚시, 맨손잡기 등으로 계곡의 여왕이라고 불리는 산천어를 잡는 체험을 할 수 있다. 산천어 얼음낚시의 손맛은 물론 바로 회나 구이로 맛있게 먹을 수 있고 낚시 외에도 얼음썰매, 눈썰매, 봅슬레이 등의 다양한 겨울놀이가 펼쳐져 매년 100만명 이상이 방문하고 있다. 2027년 1월 9일부터 31일까지 열리는 이번 2027 얼음나라화천 산천어축제에서는 산천어 코타, 핀란드 사우나 등 북유럽 감성의 체험 콘텐츠도 새롭게 선보인다. 축제에 앞서 2026년 12월 26일에는 선등거리 점등식과 함께 세계 최대 실내얼음조각광장이 문을 열어 축제 분위기를 미리 느낄 수 있다.",
+      "program": "1. 산천어 체험 - 얼음낚시(현장/예약), 맨손잡기, 루어낚시 2. 눈/얼음 체험 - 얼곰이성, 세계얼음썰매, 눈썰매, 피겨 스케이트, 얼음축구, 얼음볼링, 아이스 파크골프, 아이스 RC카, 아이스 봅슬레이, 스노우 펀파크, 산천어 코타, 겨울문화촌, 핀란드 사우나, 하늘가르기, 산천어 레일바이크 3. 문화/이벤트 - 축제 여는 마당, 밤낚시 최대어 이벤트, 산타의 휴가, 얼곰이의 산책, 얼음나라 방송국, 천사의 날, 호국이의 날, 조경철 천문대 홍보관, 에티오피아 카페, 산천어 품바 공연, 산천어축제 역사거리, 화천 영수증 이벤트, 산천어 모바일 미니게임, 글로벌 테마 포토존, 닫는 마당(폐막식) 4. 편의/안전 - 종합안내센터, 낚시 가이드, 몸녹임/유아쉼터, 이동 도우미, 축제장 내부 셔틀, 의료 센터, 재난구조대, 화천소방서 등 5. 먹거리/살거리 - 산천어식당, 산천어 회센터/구이터, 향토주전부리장, 농특산물 판매점, 기념품 판매점, 축제 공식 먹거리존, 화천 8대 농특산품 홍보관, 화천 축산 구이터, 산천어 굿즈뽑기 등 6. 연계 행사 및 관광지 - 선등거리 페스티벌, 세계 최대 실내 얼음조각광장, 화천 산천어 파크골프장, 산타우체국 한국 본점, 백암산 케이블카, 5개읍면 미니 선등거리 등(세계 최대 실내 얼음조각광장 2026. 12. 26. 개장)",
+      "visitTip": "예약이 필요한 프로그램이 있을 수 있어 공식 공지를 먼저 확인해 주세요.",
+      "venue": "강원특별자치도 화천군 화천읍 산천어길 79 메인 축제장 - 화천천",
+      "hours": "운영 시간은 공식 공지 확인",
+      "accent": "#6C63FF",
+      "tint": "#EEEAFE",
+      "emoji": "🎪",
+      "officialUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=02a1c2ab-bce7-404a-9c8f-4eb4ac69acb3",
+      "sourceName": "대한민국 구석구석 축제",
+      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=02a1c2ab-bce7-404a-9c8f-4eb4ac69acb3",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
+      "sourceUpdatedAt": "2026-12-04",
+      "evidenceUrls": [
+        "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=02a1c2ab-bce7-404a-9c8f-4eb4ac69acb3",
+        "https://www.narafestival.com/01_icenara/",
+        "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/02a1c2ab-bce7-404a-9c8f-4eb4ac69acb3_546.jpg"
+      ],
+      "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/02a1c2ab-bce7-404a-9c8f-4eb4ac69acb3_546.jpg",
+      "editorialVerifiedAt": "2026-12-04",
       "featured": false
     },
     {
@@ -1528,7 +1528,7 @@
       "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=1001",
       "sourceName": "서울시 펀서울",
       "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=1001",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
       "sourceUpdatedAt": null,
       "evidenceUrls": [
         "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=1001"
@@ -1538,14 +1538,55 @@
       "visitFacts": [
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=1001",
-          "checkedAt": "2026-12-13",
-          "validThrough": "2026-12-19",
+          "checkedAt": "2026-12-14",
+          "validThrough": "2026-12-20",
           "eventStartDate": "2026-12-18",
           "eventEndDate": "2026-12-20",
           "kind": "hours",
           "text": "12:00~20:00"
         }
       ],
+      "featured": false
+    },
+    {
+      "id": "e545101d-5bed-4a95-85c2-9ad0b15a84a6",
+      "title": "철원 한탄강 얼음트레킹 축제",
+      "area": "강원특별자치도 철원군",
+      "location": {
+        "latitude": 38.2034447207908,
+        "longitude": 127.270036297712
+      },
+      "distanceKm": 75,
+      "dateLabel": "1.16–2.14",
+      "startDate": "2027-01-16",
+      "endDate": "2027-02-14",
+      "price": "유료",
+      "priceDetail": "10,000원 (철원사랑상품권 5,000원 환급) *물윗길트레킹 요금과 연계",
+      "themes": [
+        "food",
+        "culture"
+      ],
+      "fit": "먹거리 탐방·친구와 함께",
+      "summary": "*하기 축제 내용은 2026년 축제 내용으로, 2027년도 축제 내용은 업데이트 중에 있습니다* 철원 한탄강 얼음트레킹 축제는 철원 한탄강의 수려한 설경을 배경으로 개최되는 철원군 대표 겨울축제로 '대한민국 축제콘텐츠 대상' 명예의 전당에 등록되어 있으며 26-27 문화관광부 선정 우수축제로 지정되어 있다. 철원 한탄강 물윗길트레킹 코스와 연계되는 축제로 한탄강의 설경은 물론 주행사장인 승일교 하단에서 축제기간 내내 각종 공연과 겨울관련 체험을 할 수 있고 '똥바람알통구보대회'등 이벤트가 진행된다.",
+      "program": "1. 메인프로그램 : 한탄강 얼음트레킹 코스 운영, 승일교하단 주행사장 운영, 똥바람알통구보대회 등 2. 부대프로그램 : 눈썰매장, 먹거리장터, 농특산물판매부스, 구움터운영, 메인무대 공연, 평일 노래자랑 3. 소비자 참여 프로그램 : 똥바람알통구보대회",
+      "visitTip": "날씨나 현장 상황에 따라 일정이 바뀔 수 있어 출발 전 공식 공지를 확인해 주세요.",
+      "venue": "강원특별자치도 철원군 동송읍 장흥리 725 철원 한탄강 물윗길트레킹 코스 일원",
+      "hours": "운영 시간은 공식 공지 확인",
+      "accent": "#F16B40",
+      "tint": "#FFF0E8",
+      "emoji": "🥘",
+      "officialUrl": "https://gcwcf.or.kr/w1_c_6_1/5",
+      "sourceName": "대한민국 구석구석 축제",
+      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=e545101d-5bed-4a95-85c2-9ad0b15a84a6",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
+      "sourceUpdatedAt": "2026-11-02",
+      "evidenceUrls": [
+        "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=e545101d-5bed-4a95-85c2-9ad0b15a84a6",
+        "https://gcwcf.or.kr/w1_c_6_1/5",
+        "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/e545101d-5bed-4a95-85c2-9ad0b15a84a6_21.jpg"
+      ],
+      "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/e545101d-5bed-4a95-85c2-9ad0b15a84a6_21.jpg",
+      "editorialVerifiedAt": null,
       "featured": false
     },
     {
@@ -1577,7 +1618,7 @@
       "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=355",
       "sourceName": "서울시 펀서울",
       "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=355",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
       "sourceUpdatedAt": null,
       "evidenceUrls": [
         "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=355"
@@ -1587,8 +1628,8 @@
       "visitFacts": [
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=355",
-          "checkedAt": "2026-12-13",
-          "validThrough": "2026-12-19",
+          "checkedAt": "2026-12-14",
+          "validThrough": "2026-12-20",
           "eventStartDate": "2026-12-18",
           "eventEndDate": "2027-02-09",
           "kind": "hours",
@@ -1626,7 +1667,7 @@
       "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=996",
       "sourceName": "서울시 펀서울",
       "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=996",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
       "sourceUpdatedAt": null,
       "evidenceUrls": [
         "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=996"
@@ -1636,12 +1677,70 @@
       "visitFacts": [
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=996",
-          "checkedAt": "2026-12-13",
+          "checkedAt": "2026-12-14",
           "validThrough": "2026-12-19",
           "eventStartDate": "2026-12-19",
           "eventEndDate": "2026-12-19",
           "kind": "hours",
           "text": "체험코너: 15:00~17:00, 콘서트: 17:00~18:30"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "id": "funseoul-401",
+      "title": "2026 한강페스티벌-겨울",
+      "area": "서울특별시 영등포구",
+      "location": {
+        "latitude": 37.5263474738219,
+        "longitude": 126.933595431713
+      },
+      "distanceKm": 6,
+      "dateLabel": "12.19–12.27",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-27",
+      "price": "무료",
+      "priceDetail": "무료(일부 프로그램 유료)",
+      "themes": [
+        "culture"
+      ],
+      "fit": "문화 산책·주말 나들이",
+      "summary": "지역 축제 · 세부 프로그램과 참여 조건은 공식 안내에서 확인해 주세요.",
+      "program": "지역 축제 · 세부 프로그램과 참여 조건은 공식 안내에서 확인해 주세요.",
+      "visitTip": "날씨나 현장 상황에 따라 일정이 바뀔 수 있어 출발 전 공식 공지를 확인해 주세요.",
+      "venue": "한강 수상과 4개 한강공원 일대 (여의도, 반포, 뚝섬, 망원한강공원)",
+      "hours": "운영 시간은 공식 공지 확인",
+      "accent": "#B2763D",
+      "tint": "#F8EFE4",
+      "emoji": "🎭",
+      "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=401",
+      "sourceName": "서울시 펀서울",
+      "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=401",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
+      "sourceUpdatedAt": null,
+      "evidenceUrls": [
+        "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=401"
+      ],
+      "officialImageUrl": null,
+      "editorialVerifiedAt": null,
+      "visitFacts": [
+        {
+          "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=401",
+          "checkedAt": "2026-12-14",
+          "validThrough": "2026-12-20",
+          "eventStartDate": "2026-12-19",
+          "eventEndDate": "2026-12-27",
+          "kind": "hours",
+          "text": "프로그램별 상이"
+        },
+        {
+          "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=401",
+          "checkedAt": "2026-12-14",
+          "validThrough": "2026-12-20",
+          "eventStartDate": "2026-12-19",
+          "eventEndDate": "2026-12-27",
+          "kind": "audience",
+          "text": "누구나"
         }
       ],
       "featured": false
@@ -1679,73 +1778,15 @@
       "officialUrl": "https://www.hpftf.or.kr/contentsView.do?pageId=www257",
       "sourceName": "대한민국 구석구석 축제",
       "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=3afbe8aa-05a3-4cdc-aa7a-81ae0bb36cfd",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
-      "sourceUpdatedAt": "2026-11-16",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
+      "sourceUpdatedAt": "2026-12-14",
       "evidenceUrls": [
         "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=3afbe8aa-05a3-4cdc-aa7a-81ae0bb36cfd",
         "https://www.hpftf.or.kr/contentsView.do?pageId=www257",
-        "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/3afbe8aa-05a3-4cdc-aa7a-81ae0bb36cfd_95.jpg"
+        "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/3afbe8aa-05a3-4cdc-aa7a-81ae0bb36cfd_106.jpg"
       ],
-      "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/3afbe8aa-05a3-4cdc-aa7a-81ae0bb36cfd_95.jpg",
+      "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/3afbe8aa-05a3-4cdc-aa7a-81ae0bb36cfd_106.jpg",
       "editorialVerifiedAt": null,
-      "featured": false
-    },
-    {
-      "id": "funseoul-401",
-      "title": "2026 한강페스티벌-겨울",
-      "area": "서울특별시 영등포구",
-      "location": {
-        "latitude": 37.5263474738219,
-        "longitude": 126.933595431713
-      },
-      "distanceKm": 6,
-      "dateLabel": "12.19–12.27",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-27",
-      "price": "무료",
-      "priceDetail": "무료(일부 프로그램 유료)",
-      "themes": [
-        "culture"
-      ],
-      "fit": "문화 산책·주말 나들이",
-      "summary": "지역 축제 · 세부 프로그램과 참여 조건은 공식 안내에서 확인해 주세요.",
-      "program": "지역 축제 · 세부 프로그램과 참여 조건은 공식 안내에서 확인해 주세요.",
-      "visitTip": "날씨나 현장 상황에 따라 일정이 바뀔 수 있어 출발 전 공식 공지를 확인해 주세요.",
-      "venue": "한강 수상과 4개 한강공원 일대 (여의도, 반포, 뚝섬, 망원한강공원)",
-      "hours": "운영 시간은 공식 공지 확인",
-      "accent": "#B2763D",
-      "tint": "#F8EFE4",
-      "emoji": "🎭",
-      "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=401",
-      "sourceName": "서울시 펀서울",
-      "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=401",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
-      "sourceUpdatedAt": null,
-      "evidenceUrls": [
-        "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=401"
-      ],
-      "officialImageUrl": null,
-      "editorialVerifiedAt": null,
-      "visitFacts": [
-        {
-          "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=401",
-          "checkedAt": "2026-12-13",
-          "validThrough": "2026-12-19",
-          "eventStartDate": "2026-12-19",
-          "eventEndDate": "2026-12-27",
-          "kind": "hours",
-          "text": "프로그램별 상이"
-        },
-        {
-          "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=401",
-          "checkedAt": "2026-12-13",
-          "validThrough": "2026-12-19",
-          "eventStartDate": "2026-12-19",
-          "eventEndDate": "2026-12-27",
-          "kind": "audience",
-          "text": "누구나"
-        }
-      ],
       "featured": false
     },
     {
@@ -1780,7 +1821,7 @@
       "officialUrl": "https://dongjangkun.com/index.php",
       "sourceName": "대한민국 구석구석 축제",
       "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=fa0210d0-c2ce-4388-ae6e-bf81716018c9",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
       "sourceUpdatedAt": "2026-11-26",
       "evidenceUrls": [
         "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=fa0210d0-c2ce-4388-ae6e-bf81716018c9",
@@ -1820,7 +1861,7 @@
       "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=415",
       "sourceName": "서울시 펀서울",
       "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=415",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
       "sourceUpdatedAt": null,
       "evidenceUrls": [
         "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=415"
@@ -1830,8 +1871,8 @@
       "visitFacts": [
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=415",
-          "checkedAt": "2026-12-13",
-          "validThrough": "2026-12-19",
+          "checkedAt": "2026-12-14",
+          "validThrough": "2026-12-20",
           "eventStartDate": "2026-12-24",
           "eventEndDate": "2026-12-27",
           "kind": "hours",
@@ -1839,8 +1880,8 @@
         },
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=415",
-          "checkedAt": "2026-12-13",
-          "validThrough": "2026-12-19",
+          "checkedAt": "2026-12-14",
+          "validThrough": "2026-12-20",
           "eventStartDate": "2026-12-24",
           "eventEndDate": "2026-12-27",
           "kind": "audience",
@@ -1878,7 +1919,7 @@
       "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=993",
       "sourceName": "서울시 펀서울",
       "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=993",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
       "sourceUpdatedAt": null,
       "evidenceUrls": [
         "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=993"
@@ -1888,8 +1929,8 @@
       "visitFacts": [
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=993",
-          "checkedAt": "2026-12-13",
-          "validThrough": "2026-12-19",
+          "checkedAt": "2026-12-14",
+          "validThrough": "2026-12-20",
           "eventStartDate": "2026-12-27",
           "eventEndDate": "2026-12-27",
           "kind": "hours",
@@ -1897,8 +1938,8 @@
         },
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=993",
-          "checkedAt": "2026-12-13",
-          "validThrough": "2026-12-19",
+          "checkedAt": "2026-12-14",
+          "validThrough": "2026-12-20",
           "eventStartDate": "2026-12-27",
           "eventEndDate": "2026-12-27",
           "kind": "audience",
@@ -1936,7 +1977,7 @@
       "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=336",
       "sourceName": "서울시 펀서울",
       "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=336",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
       "sourceUpdatedAt": null,
       "evidenceUrls": [
         "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=336"
@@ -1946,8 +1987,8 @@
       "visitFacts": [
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=336",
-          "checkedAt": "2026-12-13",
-          "validThrough": "2026-12-19",
+          "checkedAt": "2026-12-14",
+          "validThrough": "2026-12-20",
           "eventStartDate": "2026-12-29",
           "eventEndDate": "2027-01-01",
           "kind": "hours",
@@ -1985,7 +2026,7 @@
       "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=389",
       "sourceName": "서울시 펀서울",
       "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=389",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
       "sourceUpdatedAt": null,
       "evidenceUrls": [
         "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=389"
@@ -1995,8 +2036,8 @@
       "visitFacts": [
         {
           "sourceUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=389",
-          "checkedAt": "2026-12-13",
-          "validThrough": "2026-12-19",
+          "checkedAt": "2026-12-14",
+          "validThrough": "2026-12-20",
           "eventStartDate": "2026-12-31",
           "eventEndDate": "2027-01-01",
           "kind": "hours",
@@ -2036,55 +2077,13 @@
       "officialUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=8a2de891-7ad4-422e-8c65-aca20a328f6b",
       "sourceName": "대한민국 구석구석 축제",
       "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=8a2de891-7ad4-422e-8c65-aca20a328f6b",
-      "lastCheckedAt": "2026-12-13T21:26:56.139Z",
+      "lastCheckedAt": "2026-12-14T21:47:49.167Z",
       "sourceUpdatedAt": "2026-12-10",
       "evidenceUrls": [
         "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=8a2de891-7ad4-422e-8c65-aca20a328f6b",
         "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/8a2de891-7ad4-422e-8c65-aca20a328f6b_13.jpg"
       ],
       "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/8a2de891-7ad4-422e-8c65-aca20a328f6b_13.jpg",
-      "editorialVerifiedAt": null,
-      "featured": false
-    },
-    {
-      "id": "351cd2d7-3873-428b-a508-df9bce612bfc",
-      "title": "울산 성남동 눈꽃축제",
-      "area": "울산광역시 중구",
-      "location": {
-        "latitude": 35.5535380301476,
-        "longitude": 129.317308201549
-      },
-      "distanceKm": 306,
-      "dateLabel": "12.24–12.27",
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-27",
-      "price": "무료",
-      "priceDetail": "무료",
-      "themes": [
-        "food",
-        "nature",
-        "culture"
-      ],
-      "fit": "먹거리 탐방·친구와 함께",
-      "summary": "성남동 눈꽃축제는 눈을 보기 어려운 울산 원도심에서 겨울 분위기를 즐길 수 있도록 기획된 도심형 겨울 축제이다. 2006년에 시작해 2026년 제20회를 맞이하며, 청춘문화기획단이 주최·주관하고 울산 중구가 후원한다. 축제는 2026년 12월 24일부터 12월 27일까지 울산 중구 성남동 젊음의거리 일원에서 무료로 운영된다. 행사 기간 동안 젊음의거리를 중심으로 인공눈 연출과 트리숲이 조성되며, 눈사람 체험장과 포토존, 크리스마스 합창대회, 무대공연, 퍼레이드, 윈터 버블쇼 등 다양한 프로그램이 진행된다. 또한 먹거리마켓과 프리마켓이 함께 운영되어 방문객에게 볼거리와 즐길 거리를 제공한다.",
-      "program": "1. 메인프로그램 - 개막식 - 퍼레이드 - 윈터버블쇼 - 눈꽃연출 - 트리숲 2. 부대프로그램 - 눈사람체험 - 크리스마스합창대회 - 무대공연 - 거리공연 - 마술공연 - 포토존 3. 소비자 참여 프로그램 - 먹거리마켓 4. 기타 내용 - 프리마켓",
-      "visitTip": "날씨나 현장 상황에 따라 일정이 바뀔 수 있어 출발 전 공식 공지를 확인해 주세요.",
-      "venue": "울산광역시 중구 젊음의거리 15 (성남동) 젊음의거리 일원",
-      "hours": "운영 시간은 공식 공지 확인",
-      "accent": "#F16B40",
-      "tint": "#FFF0E8",
-      "emoji": "🥘",
-      "officialUrl": "https://ulsansnow.com/",
-      "sourceName": "대한민국 구석구석 축제",
-      "sourceUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=351cd2d7-3873-428b-a508-df9bce612bfc",
-      "lastCheckedAt": "2026-12-09T21:00:46.595Z",
-      "sourceUpdatedAt": "2026-11-20",
-      "evidenceUrls": [
-        "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=351cd2d7-3873-428b-a508-df9bce612bfc",
-        "https://ulsansnow.com/",
-        "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/351cd2d7-3873-428b-a508-df9bce612bfc_49.jpg"
-      ],
-      "officialImageUrl": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/351cd2d7-3873-428b-a508-df9bce612bfc_49.jpg",
       "editorialVerifiedAt": null,
       "featured": false
     }
