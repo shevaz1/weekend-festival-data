@@ -39681,7 +39681,98 @@
       "baselineCheckedAt": "2026-12-15T21:19:08.629Z",
       "ageHours": 24.245979722222224,
       "httpStatus": 200,
-      "note": "공개확인시각24시간초과관측. 실제새공개파일검증까지미해소."
+      "note": "게시전24시간초과를관측했고두공개데이터파일의원주소가새내용과일치한후해소됨을확인. 과거관측값/시각은보존.",
+      "resolvedByNewPublication": true,
+      "resolvedAt": "2026-12-16T21:39:07.816Z",
+      "newPublicCheckedAt": "2026-12-16T21:22:21.761Z"
+    },
+    "publicationVerification": {
+      "dataCommit": "b100ad7a182f5bed5bb5e780f00c6b92b8b146fd",
+      "verifiedAt": "2026-12-16T21:39:07.816Z",
+      "dataReceipts": [
+        {
+          "file": "festivals-v2.json",
+          "apiBytesMatch": true,
+          "schema": 2,
+          "count": 938,
+          "checkedAt": "2026-12-16T21:22:21.761Z",
+          "sha256": "dc9ac70f2fa1acf2993557e7471649efb697ec24213bb5a812ffcfc63a21ea77",
+          "checks": [
+            {
+              "url": "https://raw.githubusercontent.com/shevaz1/weekend-festival-data/b100ad7a182f5bed5bb5e780f00c6b92b8b146fd/festivals-v2.json",
+              "status": 200,
+              "bytesMatch": true,
+              "publicCheckedAt": "2026-12-16T21:22:21.761Z",
+              "publicSchema": 2,
+              "publicCount": 938,
+              "ageHours": 0.2793627777777778,
+              "over24HoursObserved": false
+            },
+            {
+              "url": "https://raw.githubusercontent.com/shevaz1/weekend-festival-data/main/festivals-v2.json",
+              "status": 200,
+              "bytesMatch": true,
+              "publicCheckedAt": "2026-12-16T21:22:21.761Z",
+              "publicSchema": 2,
+              "publicCount": 938,
+              "ageHours": 0.2794597222222222,
+              "over24HoursObserved": false
+            },
+            {
+              "url": "https://raw.githubusercontent.com/shevaz1/weekend-festival-data/main/festivals-v2.json?t=1797457147418",
+              "status": 200,
+              "bytesMatch": true,
+              "publicCheckedAt": "2026-12-16T21:22:21.761Z",
+              "publicSchema": 2,
+              "publicCount": 938,
+              "ageHours": 0.27944416666666666,
+              "over24HoursObserved": false
+            }
+          ]
+        },
+        {
+          "file": "festivals.json",
+          "apiBytesMatch": true,
+          "schema": 1,
+          "count": 44,
+          "checkedAt": "2026-12-16T21:22:21.761Z",
+          "sha256": "fa08c56b0ffbdc379703b11b7f7b1196129a0a2fa7f67f0b9e5c1859422418fb",
+          "checks": [
+            {
+              "url": "https://raw.githubusercontent.com/shevaz1/weekend-festival-data/b100ad7a182f5bed5bb5e780f00c6b92b8b146fd/festivals.json",
+              "status": 200,
+              "bytesMatch": true,
+              "publicCheckedAt": "2026-12-16T21:22:21.761Z",
+              "publicSchema": 1,
+              "publicCount": 44,
+              "ageHours": 0.2792838888888889,
+              "over24HoursObserved": false
+            },
+            {
+              "url": "https://raw.githubusercontent.com/shevaz1/weekend-festival-data/main/festivals.json",
+              "status": 200,
+              "bytesMatch": true,
+              "publicCheckedAt": "2026-12-16T21:22:21.761Z",
+              "publicSchema": 1,
+              "publicCount": 44,
+              "ageHours": 0.27928416666666667,
+              "over24HoursObserved": false
+            },
+            {
+              "url": "https://raw.githubusercontent.com/shevaz1/weekend-festival-data/main/festivals.json?t=1797457147150",
+              "status": 200,
+              "bytesMatch": true,
+              "publicCheckedAt": "2026-12-16T21:22:21.761Z",
+              "publicSchema": 1,
+              "publicCount": 44,
+              "ageHours": 0.27928416666666667,
+              "over24HoursObserved": false
+            }
+          ]
+        }
+      ],
+      "appDeploymentPerformed": false,
+      "scope": "GitHub API/커밋·일반·시간쿼리 HTTPS의 두 데이터파일 스키마·건수·시각·바이트일치 확인. 업로드만으로완료처리하지않음."
     }
   }
 }
